@@ -713,6 +713,20 @@ For any links with duplicates:
 
 **Validates: Requirements 1.14**
 
+### Property 9: Every Link Is Found
+
+*For any* markdown assembled from known link fragments (inline links with or without a title, images, autolinks, bare URLs, reference definitions) mixed with plain text, inline code and fenced code, `extractLinks` returns exactly the URLs of the link fragments, in document order, each with offsets that slice back to the URL.
+
+```
+For any generated (markdown, expectedUrls):
+  extractLinks(markdown).links.map(l => l.url) === expectedUrls
+  And: for each link, markdown.slice(link.start, link.end) === link.url
+```
+
+Added after the first implementation: Properties 2 and 6 only constrain links that are returned, so they cannot catch a link that is silently skipped. This property failed immediately on the original extractor (`[a](http://a.com "a")`), which located URLs by searching from the end of the node and dropped links with titles.
+
+**Validates: Requirements 1.1, 1.2, 1.3, 1.4, 1.5, 1.12**
+
 ## Error Handling
 
 ### SSRF Guard Errors

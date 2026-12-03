@@ -64,7 +64,7 @@ export function Tombstone({ grave }: { grave: Grave }) {
           {truncateMiddle(grave.url.replace(/^https?:\/\//, ""), 48)}
         </a>
 
-        {detail && <p className="text-xs text-mist/90">{detail}</p>}
+        {detail && <p className="break-all text-xs text-mist/90">{detail}</p>}
 
         {snapshot && (
           <a

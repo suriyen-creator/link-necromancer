@@ -6,30 +6,78 @@ Paste any markdown file. Link Necromancer checks every link, finds the ones that
 (link rot), raises them from the dead with a Wayback Machine snapshot, and hands you back
 the repaired markdown.
 
-Built for **Kiroween 2026**, category **Resurrection**.
+Built with [Kiro](https://kiro.dev) for **Kiroween 2026**, category **Resurrection**.
 
-- **Live app:** _coming soon_
+- **Live app:** https://link-necromancer.vercel.app
 - **Demo video:** _coming soon_
+- **How Kiro was used:** [docs/KIRO_WRITEUP.md](docs/KIRO_WRITEUP.md)
+
+![The graveyard after checking the demo README](docs/images/graveyard.png)
 
 ## How it works
-1. Paste markdown, or click **Summon a cursed README** for a demo.
-2. Click **Raise the Dead**.
-3. Every link becomes a grave in the graveyard:
+
+1. Paste markdown, open a `.md` file, or click **Summon a cursed README** for a demo.
+2. Click **Raise the Dead**. Every unique link is checked (5 at a time, up to 150 links).
+3. Each link becomes a grave:
 
 | State | Meaning |
 |---|---|
 | 💙 Still Breathing | Link works |
 | 🧟 Risen | Dead, restored from the Wayback Machine |
 | 🪦 Lost Soul | Dead, no archived copy found |
-| 🕯️ Restless Spirit | The site blocked our check; it may still be alive |
+| 🕯️ Restless Spirit | Could not confirm it is alive (blocked our check, rate-limited, or redirects to another site's homepage); an archived copy is offered but not chosen for you |
 
-4. Choose which links to resurrect, review the diff, then copy or download the repaired markdown.
+4. Choose which links to resurrect, review the diff, then copy or download
+   `README.resurrected.md`.
+
+### Under the hood
+
+- **Extraction** (`lib/extract.ts`): remark + remark-gfm parse the markdown; inline links,
+  images, reference definitions, autolinks and bare URLs are collected with exact source
+  offsets. Anything inside code blocks or inline code is ignored.
+- **Rewriting** (`lib/rewrite.ts`): replacements are spliced in by offset, from the end of the
+  file backwards. Never `String.replace`: a Wayback URL contains the original URL, so
+  replacing text would wrap links twice.
+- **Checking** (`lib/check.ts`): `HEAD` first, `GET` if the server refuses `HEAD`; redirects
+  are followed by hand (at most 5) so every hop is checked; one 8 second budget per link.
+  404, 410, 5xx, DNS failures, refused connections, TLS errors and timeouts are dead;
+  401/403/429 are restless. A deep link that now lands on a different site's homepage
+  (`geocities.com/SiliconValley/` → `yahoo.com/`) is restless too: a "soft death".
+- **SSRF guard** (`lib/ssrf.ts`): http(s) only; the hostname is resolved and every address
+  must be public unicast (no loopback, private, link-local, CGNAT, multicast or reserved
+  ranges, including IPv4-mapped IPv6). The guard runs again on every redirect hop.
+- **Wayback lookup** (`lib/wayback.ts`): the Availability API first, then the CDX API
+  (only snapshots that returned HTTP 200). Archive links always use
+  `https://web.archive.org/web/<timestamp>/<original>`.
+
+### Known limitations
+
+- Some sites answer bots differently from browsers; those links show up as Restless rather
+  than dead, on purpose.
+- "Soft 404" pages that return 200 are only detected in the foreign-homepage case.
+- DNS is resolved for the SSRF check and again by `fetch`, so a DNS-rebinding attacker could
+  in theory race the two lookups. The function has no access to anything private on Vercel,
+  but a self-hosted deployment should add an egress firewall.
 
 ## Run locally
+
 ```bash
 npm install
 npm run dev     # http://localhost:3000
-npm test        # unit + property-based tests
+npm test        # 193 unit + property-based tests (vitest + fast-check)
+npm run build
+```
+
+## Project layout
+
+```
+.kiro/steering/      product, tech, structure and UI rules Kiro reads on every run
+.kiro/specs/         requirements.md, design.md, tasks.md written by Kiro spec mode
+.kiro/hooks/         README API sync, verify-on-stop, spooky copy check
+app/                 page, layout, styles, GET /api/link
+components/          MarkdownInput, Graveyard, Tombstone, ZombieHand, ResultPanel
+lib/                 framework-free logic: extract, rewrite, classify, ssrf, check, wayback, pool
+tests/               unit tests and property tests (*.property.test.ts)
 ```
 
 ## API
@@ -64,11 +112,24 @@ Check a single URL and retrieve its status with optional Wayback Machine snapsho
 - `error` (string, optional): Error message if check failed
 
 **Error Responses:**
-- `400 Bad Request`: Missing `url` parameter or URL blocked by SSRF guard
+- `400 Bad Request`: missing `url`, not http(s), longer than 2048 characters, or blocked by the SSRF guard (localhost, private, link-local or reserved address)
+- `500 Internal Server Error`: unexpected failure while checking
+
+Successful responses are cached at the edge for an hour (`s-maxage=3600, stale-while-revalidate=86400`).
 
 ## How Kiro was used
-See [`.kiro/`](.kiro) for the steering docs, specs and hooks used to build this project.
-_Full write-up coming soon._
+
+Kiro CLI wrote the spec (requirements, design with 8 correctness properties, a 17-task
+dependency graph), executed the first tasks with its task orchestrator, and ran two agent
+hooks during the build. Steering docs kept every run on the same rules. Kiro's monthly usage
+limit was reached during task 3.3; the remaining tasks were finished with Claude Code against
+the same spec. The full, honest account is in [docs/KIRO_WRITEUP.md](docs/KIRO_WRITEUP.md).
+
+## Credits
+
+Archived pages come from the [Internet Archive's Wayback Machine](https://web.archive.org/).
+Fonts: Creepster and JetBrains Mono (SIL Open Font License) via Google Fonts.
 
 ## License
+
 [MIT](LICENSE)
