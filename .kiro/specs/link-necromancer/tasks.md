@@ -6,7 +6,7 @@ This plan builds Link Necromancer as a thin vertical slice first: types → extr
 
 ## Tasks
 
-- [ ] 1. Set up project structure and shared types
+- [x] 1. Set up project structure and shared types
   - Install dependencies: `next`, `react`, `react-dom`, `typescript`, `@types/node`, `@types/react`, `@types/react-dom`, `tailwindcss`, `postcss`, `autoprefixer`, `unified`, `remark-parse`, `remark-gfm`, `unist-util-visit`, `ipaddr.js`, `vitest`, `@vitest/ui`, `fast-check`
   - Create `tsconfig.json` with `strict: true`
   - Create `tailwind.config.ts` and `postcss.config.js`
@@ -14,8 +14,8 @@ This plan builds Link Necromancer as a thin vertical slice first: types → extr
   - Create `lib/types.ts` with all shared TypeScript types: `LinkStatus`, `ExtractedLink`, `Snapshot`, `LinkVerdict`, `CheckResult`, `ExtractionResult`, `ReplacementMap`, `DnsResolver`, `CheckDependencies`, `WaybackDependencies`
   - _Requirements: All (foundational types)_
 
-- [ ] 2. Implement link extraction module
-  - [ ] 2.1 Create `lib/extract.ts` with `extractLinks` and `uniqueUrls` functions
+- [x] 2. Implement link extraction module
+  - [x] 2.1 Create `lib/extract.ts` with `extractLinks` and `uniqueUrls` functions
     - Parse markdown AST with `unified`, `remark-parse`, and `remark-gfm`
     - Walk AST with `unist-util-visit` to find `link`, `image`, `definition`, `autolink`, and `url` nodes
     - Skip nodes with `code`, `inlineCode`, or `blockCode` ancestors
@@ -25,50 +25,50 @@ This plan builds Link Necromancer as a thin vertical slice first: types → extr
     - Implement `uniqueUrls` to deduplicate by URL while preserving first-seen order
     - _Requirements: 1.1, 1.2, 1.3, 1.4, 1.5, 1.6, 1.7, 1.8, 1.9, 1.10, 1.11, 1.12, 1.13, 1.14_
 
-  - [ ]* 2.2 Write unit tests for `lib/extract.ts`
+  - [x]* 2.2 Write unit tests for `lib/extract.ts`
     - Test each link syntax: inline, image, reference definition, autolink, bare URL
     - Test code block exclusion: fenced, indented, inline code
     - Test skipping: `mailto:`, relative URLs, `#` fragments
     - Test `uniqueUrls` deduplication and first-seen order
     - _Requirements: 1.1-1.14_
 
-  - [ ]* 2.3 Write property test: Offsets Are Exact (Property 2)
+  - [x]* 2.3 Write property test: Offsets Are Exact (Property 2)
     - **Property 2: Offsets Are Exact**
     - **Validates: Requirements 1.1, 1.2, 1.3, 1.4, 1.5, 1.12, 9.2**
     - Generate arbitrary markdown with `fc.lorem()`, inline links, images, references, bare URLs
     - For every extracted link, verify `markdown.slice(link.start, link.end) === link.url`
     - _Requirements: 9.2_
 
-  - [ ]* 2.4 Write property test: Code Is Inert (Property 6)
+  - [x]* 2.4 Write property test: Code Is Inert (Property 6)
     - **Property 6: Code Is Inert**
     - **Validates: Requirements 1.6, 1.7, 1.8, 9.6**
     - Generate markdown containing only fenced code blocks and inline code with URLs inside
     - Verify `extractLinks(markdown).links.length === 0`
     - _Requirements: 9.6_
 
-  - [ ]* 2.5 Write property test: Deduplication Preserves First-Seen Order (Property 8)
+  - [x]* 2.5 Write property test: Deduplication Preserves First-Seen Order (Property 8)
     - **Property 8: Deduplication Preserves First-Seen Order**
     - **Validates: Requirements 1.14**
     - Generate arrays of `ExtractedLink` with duplicate URLs
     - Verify `uniqueUrls` returns each URL once in first-seen order
     - _Requirements: 1.14_
 
-- [ ] 3. Implement markdown rewriting module
-  - [ ] 3.1 Create `lib/rewrite.ts` with `rewriteMarkdown` function
+- [x] 3. Implement markdown rewriting module
+  - [x] 3.1 Create `lib/rewrite.ts` with `rewriteMarkdown` function
     - Accept markdown string, extracted links array, and replacement map
     - Filter links to those whose URL is in the replacement map
     - Sort filtered links by `start` offset in descending order
     - Replace each URL by string slicing from end to start
     - _Requirements: 2.1, 2.2, 2.3, 2.4, 2.5_
 
-  - [ ]* 3.2 Write unit tests for `lib/rewrite.ts`
+  - [x]* 3.2 Write unit tests for `lib/rewrite.ts`
     - Test empty replacement map (identity)
     - Test single replacement
     - Test multiple replacements in correct order
     - Test preservation of text outside replaced ranges
     - _Requirements: 2.1-2.5_
 
-  - [ ]* 3.3 Write property test: Identity (Property 1)
+  - [-]* 3.3 Write property test: Identity (Property 1)
     - **Property 1: Identity**
     - **Validates: Requirements 2.4, 9.1**
     - Generate arbitrary markdown
@@ -98,8 +98,8 @@ This plan builds Link Necromancer as a thin vertical slice first: types → extr
     - Verify second application produces identical output to first
     - _Requirements: 9.5_
 
-- [ ] 4. Implement link status classification module
-  - [ ] 4.1 Create `lib/classify.ts` with `classifyResponse` function
+- [x] 4. Implement link status classification module
+  - [x] 4.1 Create `lib/classify.ts` with `classifyResponse` function
     - Map HTTP status codes: 2xx/3xx → alive, 404/410/5xx → dead, 401/403/429 → restless
     - Map error codes: DNS errors, connection refused, TLS errors, timeouts → dead or restless
     - Ensure every code 100-599 and known error type maps to exactly one status

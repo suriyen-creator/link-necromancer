@@ -1,0 +1,146 @@
+{
+  "pbtResults": {},
+  "executionHistory": {
+    "1. Set up project structure and shared types": [
+      {
+        "executionId": "45e9e575-df29-41cd-8d8e-44c1c7ac890b",
+        "chatSessionId": "sess_ff76d378-8cb7-453b-b3fc-175d7174a34f",
+        "timestamp": 1796281644562
+      },
+      {
+        "executionId": "45e9e575-df29-41cd-8d8e-44c1c7ac890b",
+        "chatSessionId": "sess_ff76d378-8cb7-453b-b3fc-175d7174a34f",
+        "timestamp": 1796281689374
+      }
+    ],
+    "2.1 Create `lib/extract.ts` with `extractLinks` and `uniqueUrls` functions": [
+      {
+        "executionId": "45e9e575-df29-41cd-8d8e-44c1c7ac890b",
+        "chatSessionId": "sess_ff76d378-8cb7-453b-b3fc-175d7174a34f",
+        "timestamp": 1796281692221
+      },
+      {
+        "executionId": "45e9e575-df29-41cd-8d8e-44c1c7ac890b",
+        "chatSessionId": "sess_ff76d378-8cb7-453b-b3fc-175d7174a34f",
+        "timestamp": 1796281936058
+      }
+    ],
+    "2. Implement link extraction module": [
+      {
+        "executionId": "45e9e575-df29-41cd-8d8e-44c1c7ac890b",
+        "chatSessionId": "sess_ff76d378-8cb7-453b-b3fc-175d7174a34f",
+        "timestamp": 1796281936082
+      }
+    ],
+    "3.1 Create `lib/rewrite.ts` with `rewriteMarkdown` function": [
+      {
+        "executionId": "45e9e575-df29-41cd-8d8e-44c1c7ac890b",
+        "chatSessionId": "sess_ff76d378-8cb7-453b-b3fc-175d7174a34f",
+        "timestamp": 1796281944387
+      },
+      {
+        "executionId": "45e9e575-df29-41cd-8d8e-44c1c7ac890b",
+        "chatSessionId": "sess_ff76d378-8cb7-453b-b3fc-175d7174a34f",
+        "timestamp": 1796281982674
+      }
+    ],
+    "3. Implement markdown rewriting module": [
+      {
+        "executionId": "45e9e575-df29-41cd-8d8e-44c1c7ac890b",
+        "chatSessionId": "sess_ff76d378-8cb7-453b-b3fc-175d7174a34f",
+        "timestamp": 1796281982698
+      }
+    ],
+    "4.1 Create `lib/classify.ts` with `classifyResponse` function": [
+      {
+        "executionId": "45e9e575-df29-41cd-8d8e-44c1c7ac890b",
+        "chatSessionId": "sess_ff76d378-8cb7-453b-b3fc-175d7174a34f",
+        "timestamp": 1796281986691
+      },
+      {
+        "executionId": "45e9e575-df29-41cd-8d8e-44c1c7ac890b",
+        "chatSessionId": "sess_ff76d378-8cb7-453b-b3fc-175d7174a34f",
+        "timestamp": 1796282033384
+      }
+    ],
+    "4. Implement link status classification module": [
+      {
+        "executionId": "45e9e575-df29-41cd-8d8e-44c1c7ac890b",
+        "chatSessionId": "sess_ff76d378-8cb7-453b-b3fc-175d7174a34f",
+        "timestamp": 1796282033407
+      }
+    ],
+    "2.2 Write unit tests for `lib/extract.ts`": [
+      {
+        "executionId": "45e9e575-df29-41cd-8d8e-44c1c7ac890b",
+        "chatSessionId": "sess_ff76d378-8cb7-453b-b3fc-175d7174a34f",
+        "timestamp": 1796282368803
+      }
+    ],
+    "2.3 Write property test: Offsets Are Exact (Property 2)": [
+      {
+        "executionId": "45e9e575-df29-41cd-8d8e-44c1c7ac890b",
+        "chatSessionId": "sess_ff76d378-8cb7-453b-b3fc-175d7174a34f",
+        "timestamp": 1796282373231
+      },
+      {
+        "executionId": "45e9e575-df29-41cd-8d8e-44c1c7ac890b",
+        "chatSessionId": "sess_ff76d378-8cb7-453b-b3fc-175d7174a34f",
+        "timestamp": 1796282639520
+      }
+    ],
+    "2.4 Write property test: Code Is Inert (Property 6)": [
+      {
+        "executionId": "45e9e575-df29-41cd-8d8e-44c1c7ac890b",
+        "chatSessionId": "sess_ff76d378-8cb7-453b-b3fc-175d7174a34f",
+        "timestamp": 1796282643194
+      },
+      {
+        "executionId": "45e9e575-df29-41cd-8d8e-44c1c7ac890b",
+        "chatSessionId": "sess_ff76d378-8cb7-453b-b3fc-175d7174a34f",
+        "timestamp": 1796284681345
+      }
+    ],
+    "2.5 Write property test: Deduplication Preserves First-Seen Order (Property 8)": [
+      {
+        "executionId": "45e9e575-df29-41cd-8d8e-44c1c7ac890b",
+        "chatSessionId": "sess_ff76d378-8cb7-453b-b3fc-175d7174a34f",
+        "timestamp": 1796284685713
+      },
+      {
+        "executionId": "45e9e575-df29-41cd-8d8e-44c1c7ac890b",
+        "chatSessionId": "sess_ff76d378-8cb7-453b-b3fc-175d7174a34f",
+        "timestamp": 1796284906440
+      }
+    ],
+    "3.2 Write unit tests for `lib/rewrite.ts`": [
+      {
+        "executionId": "45e9e575-df29-41cd-8d8e-44c1c7ac890b",
+        "chatSessionId": "sess_ff76d378-8cb7-453b-b3fc-175d7174a34f",
+        "timestamp": 1796284911413
+      },
+      {
+        "executionId": "45e9e575-df29-41cd-8d8e-44c1c7ac890b",
+        "chatSessionId": "sess_ff76d378-8cb7-453b-b3fc-175d7174a34f",
+        "timestamp": 1796284947287
+      },
+      {
+        "executionId": "45e9e575-df29-41cd-8d8e-44c1c7ac890b",
+        "chatSessionId": "sess_ff76d378-8cb7-453b-b3fc-175d7174a34f",
+        "timestamp": 1796284951076
+      },
+      {
+        "executionId": "45e9e575-df29-41cd-8d8e-44c1c7ac890b",
+        "chatSessionId": "sess_ff76d378-8cb7-453b-b3fc-175d7174a34f",
+        "timestamp": 1796285408460
+      }
+    ],
+    "3.3 Write property test: Identity (Property 1)": [
+      {
+        "executionId": "45e9e575-df29-41cd-8d8e-44c1c7ac890b",
+        "chatSessionId": "sess_ff76d378-8cb7-453b-b3fc-175d7174a34f",
+        "timestamp": 1796285418303
+      }
+    ]
+  }
+}

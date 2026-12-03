@@ -1,0 +1,14 @@
+{
+  "version": "v1",
+  "hooks": [
+    {
+      "name": "Spooky copy and accessibility check",
+      "trigger": "PostFileSave",
+      "matcher": "components/.*\\.tsx$",
+      "action": {
+        "type": "agent",
+        "prompt": "A UI component just changed. Check it against .kiro/steering/spooky-ui.md: every spooky label (Still Breathing, Risen, Lost Soul, Restless Spirit) must have its plain-language subtitle visible nearby; state must never be conveyed by colour alone (icon + text label); interactive elements need accessible names; non-essential animation must be disabled under prefers-reduced-motion. Fix any violation in that file only, and say briefly what you changed (or 'no issues')."
+      }
+    }
+  ]
+}

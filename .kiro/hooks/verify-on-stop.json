@@ -1,0 +1,14 @@
+{
+  "version": "v1",
+  "hooks": [
+    {
+      "name": "Verify types and tests when the agent stops",
+      "trigger": "Stop",
+      "action": {
+        "type": "command",
+        "command": "npx tsc --noEmit --pretty false 2>&1 | head -40; npx vitest run --reporter=dot 2>&1 | tail -30"
+      },
+      "timeout": 180
+    }
+  ]
+}

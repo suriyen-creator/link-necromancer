@@ -33,7 +33,38 @@ npm test        # unit + property-based tests
 ```
 
 ## API
-_To be documented._
+
+### `GET /api/link`
+
+Check a single URL and retrieve its status with optional Wayback Machine snapshot.
+
+**Query Parameters:**
+- `url` (required): The URL to check (must be `http://` or `https://`)
+
+**Response:** `200 OK` with JSON `LinkVerdict`:
+```json
+{
+  "url": "https://example.com/page",
+  "status": "dead",
+  "httpCode": 404,
+  "finalUrl": "https://example.com/page",
+  "snapshot": {
+    "url": "https://web.archive.org/web/20210101000000/https://example.com/page",
+    "timestamp": "2021-01-01T00:00:00Z"
+  }
+}
+```
+
+**Fields:**
+- `url` (string): Original URL that was checked
+- `status` (string): `"alive"` | `"dead"` | `"restless"`
+- `httpCode` (number, optional): HTTP status code if check completed
+- `finalUrl` (string, optional): Final URL after redirects (if different)
+- `snapshot` (object, optional): Wayback snapshot if found (only for dead/restless)
+- `error` (string, optional): Error message if check failed
+
+**Error Responses:**
+- `400 Bad Request`: Missing `url` parameter or URL blocked by SSRF guard
 
 ## How Kiro was used
 See [`.kiro/`](.kiro) for the steering docs, specs and hooks used to build this project.

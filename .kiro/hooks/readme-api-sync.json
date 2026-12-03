@@ -1,0 +1,14 @@
+{
+  "version": "v1",
+  "hooks": [
+    {
+      "name": "Keep README API docs in sync",
+      "trigger": "PostFileSave",
+      "matcher": "(app/api/.*\\.ts|lib/types\\.ts)$",
+      "action": {
+        "type": "agent",
+        "prompt": "The API route or the shared types in lib/types.ts just changed. Re-read app/api/link/route.ts and lib/types.ts, then update only the '## API' section of README.md so it documents GET /api/link: query parameters, the JSON response shape (LinkVerdict), status codes (200 vs 400) and one example response. Keep it under 40 lines and do not touch any other README section."
+      }
+    }
+  ]
+}
