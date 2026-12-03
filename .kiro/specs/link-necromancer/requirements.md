@@ -155,10 +155,10 @@ The MVP scope covers essential link extraction, checking, archival lookup, and m
 6. WHILE checking URLs, THE Concurrency_Pool SHALL limit parallel API calls to 5
 7. WHEN a link check result arrives, THE Graveyard_UI SHALL immediately render that link's Tombstone
 8. FOR ALL alive links, THE Tombstone SHALL display "Still Breathing" with subtitle "Link works"
-9. FOR ALL dead or restless links with a Wayback snapshot, THE Tombstone SHALL display "Risen" with subtitle "Dead, restored from Wayback Machine"
+9. FOR ALL dead links with a Wayback snapshot, THE Tombstone SHALL display "Risen" with subtitle "Dead, restored from Wayback Machine"
 10. WHERE a risen link is displayed, THE Tombstone SHALL show a zombie hand animation rising from the grave
 11. FOR ALL dead links without a Wayback snapshot, THE Tombstone SHALL display "Lost Soul" with subtitle "Dead, no archived copy found"
-12. FOR ALL restless links without a Wayback snapshot, THE Tombstone SHALL display "Restless Spirit" with subtitle "Site blocked our check, may still be alive"
+12. FOR ALL restless links, THE Tombstone SHALL display "Restless Spirit" with subtitle "Could not confirm it is alive", and WHERE a Wayback snapshot exists it SHALL link to it without labelling the link "Risen" (changed during UI review: a restless link is not resurrected by default, see 16)
 13. THE Graveyard_UI SHALL display a summary bar with counts for each Link_Status category
 14. WHEN link checking completes, THE Result_Panel SHALL display per-link include toggles
 15. FOR ALL dead links, THE Result_Panel SHALL enable the include toggle by default

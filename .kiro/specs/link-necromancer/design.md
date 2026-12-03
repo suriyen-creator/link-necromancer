@@ -438,7 +438,7 @@ interface TombstoneProps {
   - `alive` → "Still Breathing" / "Link works" / icon: pulse / color: `--pulse`
   - `risen` → "Risen" / "Dead, restored from Wayback Machine" / icon: `<ZombieHand />` / color: `--ecto`
   - `lost` → "Lost Soul" / "Dead, no archived copy found" / icon: tombstone / color: `--blood`
-  - `restless` → "Restless Spirit" / "Site blocked our check, may still be alive" / icon: candle / color: `--candle`
+  - `restless` → "Restless Spirit" / "Could not confirm it is alive" / icon: candle / color: `--candle` (shows the archive link when a snapshot exists, but is never labelled Risen)
 - URL display (truncate middle for long URLs, show full URL in tooltip)
 - If `verdict.error`, display error message in muted text
 

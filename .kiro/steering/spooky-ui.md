@@ -47,7 +47,7 @@ each card also has an icon and a text label.
 | alive | Still Breathing | Link works |
 | risen | Risen | Dead, restored from Wayback Machine |
 | lost | Lost Soul | Dead, no archived copy found |
-| restless | Restless Spirit | Site blocked our check, may still be alive |
+| restless | Restless Spirit | Could not confirm it is alive |
 
 ## Layout
 - Mobile first. Graveyard is a responsive grid (1 column on phones, 2–4 on desktop).

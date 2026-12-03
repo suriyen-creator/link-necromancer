@@ -264,7 +264,7 @@ This plan builds Link Necromancer as a thin vertical slice first: types → extr
       - alive → "Still Breathing" / "Link works" / color `--pulse`
       - risen → "Risen" / "Dead, restored from Wayback Machine" / color `--ecto`
       - lost → "Lost Soul" / "Dead, no archived copy found" / color `--blood`
-      - restless → "Restless Spirit" / "Site blocked our check, may still be alive" / color `--candle`
+      - restless → "Restless Spirit" / "Could not confirm it is alive" / color `--candle`
     - Display URL (truncate middle for long URLs, full URL in `title` attribute)
     - Display error message if `verdict.error` present
     - No animations yet
