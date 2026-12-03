@@ -97,8 +97,10 @@ What PBT caught:
   dropped could never fail them. Property 9 builds markdown from known link fragments and
   requires the extractor to return exactly those URLs. Against Kiro's original extractor it
   failed after **1 run** with ``[a](http://a.com "a")`` (shrunk 12 times): links with a
-  title, and URLs containing parentheses, were skipped. The extractor now locates the URL after
-  `](` instead of searching from the end of the node.
+  title, and URLs containing parentheses, were skipped (a rerun can just as well shrink to
+  ``![a](http://a.com/Foo_(a))``). The extractor now locates the URL after `](` instead of
+  searching from the end of the node. To replay it:
+  `git show 4bf90e9:lib/extract.ts > lib/extract.ts && npx vitest run tests/extract.completeness.property.test.ts; git checkout lib/extract.ts`
 - Property 9 also taught us something about GFM: a bare URL ending in `_`, `.`, `!` and
   similar punctuation is trimmed by the GFM autolink rules (`http://a.com/_` links to
   `http://a.com/`). That is how GitHub renders it too, so the generator was narrowed rather
