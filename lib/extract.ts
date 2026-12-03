@@ -2,147 +2,91 @@ import { unified } from 'unified';
 import remarkParse from 'remark-parse';
 import remarkGfm from 'remark-gfm';
 import { visit, SKIP } from 'unist-util-visit';
-import type { Node } from 'unist';
+import type { Nodes } from 'mdast';
 import type { ExtractedLink, ExtractionResult } from './types';
 
-interface Position {
-  start: { offset: number };
-  end: { offset: number };
+const parser = unified().use(remarkParse).use(remarkGfm);
+
+function isHttpUrl(url: string): boolean {
+  return /^https?:\/\//i.test(url);
 }
 
-interface NodeWithPosition extends Node {
-  position?: Position;
-  url?: string;
-  value?: string;
+/**
+ * Find where the raw URL text of a link-like node sits in the source.
+ * Returns the absolute [start, end) offsets, or null when the URL is not
+ * written verbatim in the source (e.g. it contains escapes or entities, or a
+ * GFM `www.` literal that remark expands to `http://www.`).
+ */
+function locateUrl(
+  markdown: string,
+  node: Nodes,
+  url: string
+): [number, number] | null {
+  const startOffset = node.position?.start.offset;
+  const endOffset = node.position?.end.offset;
+  if (startOffset === undefined || endOffset === undefined) return null;
+
+  const nodeText = markdown.slice(startOffset, endOffset);
+  let searchFrom = 0;
+
+  if (node.type === 'link' || node.type === 'image') {
+    // Inline form `[text](dest "title")`: the destination follows the last `](`.
+    // Autolinks `<url>` and GFM literals have no `](` and start at 0.
+    const paren = nodeText.lastIndexOf('](');
+    if (paren !== -1) searchFrom = paren + 2;
+  } else if (node.type === 'definition') {
+    // `[label]: dest "title"`: the destination follows the first `]:`.
+    const colon = nodeText.indexOf(']:');
+    if (colon !== -1) searchFrom = colon + 2;
+  }
+
+  const index = nodeText.indexOf(url, searchFrom);
+  if (index === -1) return null;
+  return [startOffset + index, startOffset + index + url.length];
 }
 
 /**
  * Extract all http(s) URLs from markdown, excluding code blocks and inline code.
- * Returns each URL occurrence with its exact source offset.
+ * Returns each URL occurrence with its exact source offsets, in source order.
  */
 export function extractLinks(markdown: string): ExtractionResult {
   const links: ExtractedLink[] = [];
   let skippedCount = 0;
 
-  // Parse markdown into AST
-  const tree = unified()
-    .use(remarkParse)
-    .use(remarkGfm)
-    .parse(markdown);
+  const tree = parser.parse(markdown);
 
-  // Visit all nodes in the AST
-  visit(tree, (node: NodeWithPosition) => {
-    // Skip code blocks and inline code entirely
+  visit(tree, (node: Nodes) => {
     if (node.type === 'code' || node.type === 'inlineCode') {
       return SKIP;
     }
-
-    // Extract URL based on node type
-    let url: string | undefined;
-    let urlStart: number | undefined;
-    let urlEnd: number | undefined;
-
-    if (node.type === 'link' || node.type === 'image') {
-      // Inline links: [text](url) or images: ![alt](url)
-      // Also handles autolinks: <url>
-      url = node.url;
-      if (url && node.position) {
-        const nodeText = markdown.slice(node.position.start.offset, node.position.end.offset);
-        
-        // Check for autolink format <url>
-        if (nodeText.startsWith('<') && nodeText.endsWith('>') && nodeText.length === url.length + 2) {
-          // Autolink: the URL is between < and >
-          urlStart = node.position.start.offset + 1;
-          urlEnd = node.position.end.offset - 1;
-        } else {
-          // Regular link/image format [text](url) or ![alt](url)
-          // Find the ]( sequence and then the URL follows
-          const linkParenIndex = nodeText.lastIndexOf('](');
-          if (linkParenIndex !== -1) {
-            // URL starts after ]( and goes until the final )
-            const urlStartInNode = linkParenIndex + 2;
-            urlStart = node.position.start.offset + urlStartInNode;
-            // The URL ends before the closing ), find it
-            const closeParenIndex = nodeText.indexOf(')', urlStartInNode);
-            if (closeParenIndex !== -1) {
-              urlEnd = node.position.start.offset + closeParenIndex;
-            } else {
-              urlEnd = urlStart + url.length;
-            }
-          } else {
-            // Fallback: search for the URL directly
-            const urlIndex = nodeText.indexOf(url);
-            if (urlIndex !== -1) {
-              urlStart = node.position.start.offset + urlIndex;
-              urlEnd = urlStart + url.length;
-            }
-          }
-        }
-      }
-    } else if (node.type === 'definition') {
-      // Reference definitions: [id]: url
-      url = node.url;
-      if (url && node.position) {
-        // The node position covers the entire [id]: url line
-        // Find the URL after the colon
-        const nodeText = markdown.slice(node.position.start.offset, node.position.end.offset);
-        const urlInNodeIndex = nodeText.indexOf(url);
-        if (urlInNodeIndex !== -1) {
-          urlStart = node.position.start.offset + urlInNodeIndex;
-          urlEnd = urlStart + url.length;
-        }
-      }
-    } else if (node.type === 'url') {
-      // GFM bare URLs (like https://example.com appearing raw in text)
-      url = node.value;
-      if (url && node.position) {
-        // For bare URLs, the position should be exact
-        urlStart = node.position.start.offset;
-        urlEnd = node.position.end.offset;
-      }
+    if (
+      node.type !== 'link' &&
+      node.type !== 'image' &&
+      node.type !== 'definition'
+    ) {
+      return;
     }
 
-    // Process extracted URL
-    if (url && urlStart !== undefined && urlEnd !== undefined) {
-      // Filter URLs
-      if (url.startsWith('mailto:')) {
-        skippedCount++;
-        return;
-      }
-
-      if (url.startsWith('#')) {
-        skippedCount++;
-        return;
-      }
-
-      if (!url.startsWith('http://') && !url.startsWith('https://')) {
-        skippedCount++;
-        return;
-      }
-
-      // Verify offset invariant - this is CRITICAL
-      const extractedText = markdown.slice(urlStart, urlEnd);
-      if (extractedText !== url) {
-        // If offsets don't match, we have a bug - log and skip
-        console.warn(
-          `Offset mismatch: expected "${url}" but got "${extractedText}" ` +
-          `at ${urlStart}-${urlEnd} in node type ${node.type}`
-        );
-        return;
-      }
-
-      links.push({
-        url,
-        start: urlStart,
-        end: urlEnd,
-      });
+    const url = node.url;
+    if (!url || !isHttpUrl(url)) {
+      // mailto:, relative paths, #anchors, empty destinations
+      skippedCount++;
+      return;
     }
+
+    const range = locateUrl(markdown, node, url);
+    if (!range) {
+      skippedCount++;
+      return;
+    }
+
+    links.push({ url, start: range[0], end: range[1] });
   });
 
-  return {
-    links,
-    skippedCount,
-  };
+  // The visitor is depth-first (an outer link is visited before an image
+  // nested in its text), so sort to guarantee source order.
+  links.sort((a, b) => a.start - b.start);
+  return { links, skippedCount };
 }
 
 /**
@@ -162,5 +106,3 @@ export function uniqueUrls(links: ExtractedLink[]): ExtractedLink[] {
 
   return unique;
 }
-
-

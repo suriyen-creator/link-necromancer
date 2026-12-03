@@ -58,8 +58,9 @@ describe('rewriteMarkdown', () => {
 
   it('should preserve text outside replaced ranges byte-for-byte', () => {
     const markdown = 'Visit [GitHub](https://github.com) for open source projects!';
+    const start = markdown.indexOf('https://github.com');
     const links: ExtractedLink[] = [
-      { url: 'https://github.com', start: 16, end: 34 }
+      { url: 'https://github.com', start, end: start + 'https://github.com'.length }
     ];
     const replacements: ReplacementMap = new Map([
       ['https://github.com', 'https://archive.example/github']

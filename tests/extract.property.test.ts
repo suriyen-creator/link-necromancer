@@ -513,7 +513,11 @@ describe('extractLinks - Property Tests', () => {
       fc.assert(
         fc.property(
           fc.record({
-            text: fc.string({ minLength: 1, maxLength: 10 }),
+            // Backticks or newlines in the content would end the code span/block
+            // early, so the input would no longer be "all code".
+            text: fc
+              .string({ minLength: 1, maxLength: 10 })
+              .filter((s) => !s.includes('`') && !s.includes('\n') && !s.includes('\r')),
             url: fc.webUrl(),
             codeType: fc.constantFrom('fenced', 'inline', 'indented'),
           }),
