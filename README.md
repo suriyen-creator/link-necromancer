@@ -13,7 +13,7 @@ Of the 46 dead links found, **43 (93%) still existed in the Wayback Machine**. I
 Built with [Kiro](https://kiro.dev) for **Kiroween 2026**, category **Resurrection**.
 
 - **Live app:** https://link-necromancer.vercel.app
-- **Demo video:** _coming soon_
+- **Demo video:** https://www.youtube.com/watch?v=3T4Uq7N_eaw
 - **How Kiro was used:** [docs/KIRO_WRITEUP.md](docs/KIRO_WRITEUP.md)
 
 ![The graveyard after checking the demo README](docs/images/graveyard.png)
