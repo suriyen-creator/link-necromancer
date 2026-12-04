@@ -2,9 +2,13 @@
 
 > Your README is a graveyard. Raise the dead.
 
-Paste any markdown file. Link Necromancer checks every link, finds the ones that died
-(link rot), raises them from the dead with a Wayback Machine snapshot, and hands you back
-the repaired markdown.
+Paste any markdown file or a GitHub repo URL. Link Necromancer checks every link, finds the
+ones that died (link rot), raises them from the dead with a Wayback Machine snapshot, and
+hands you back the repaired markdown.
+
+**Why it matters:** we ran 31 real READMEs through it ([census](docs/CENSUS.md)).
+Of the 46 dead links found, **43 (93%) still existed in the Wayback Machine**. In an archived
+"awesome" list, 1 link in 7 was dead.
 
 Built with [Kiro](https://kiro.dev) for **Kiroween 2026**, category **Resurrection**.
 
@@ -14,10 +18,23 @@ Built with [Kiro](https://kiro.dev) for **Kiroween 2026**, category **Resurrecti
 
 ![The graveyard after checking the demo README](docs/images/graveyard.png)
 
+## Two faces
+
+The app opens as **LinkLint**, a polite corporate link checker. Its headline glitches now and
+then, and the footer asks you not to turn off the lights. Do it anyway: the 🌙 switch
+(bottom right) brings a lightning flash, then the graveyard: Creepster headlines, tombstones,
+zombie hands, and a flashlight that finds the names of dead websites written in the dark.
+Same data, same behaviour, two vocabularies. `?night` opens the graveyard directly.
+
+| Day (LinkLint) | Night (Link Necromancer) |
+|---|---|
+| ![Day face](docs/images/day.png) | ![Night face](docs/images/night.png) |
+
 ## How it works
 
-1. Paste markdown, open a `.md` file, or click **Summon a cursed README** for a demo.
-2. Click **Raise the Dead**. Every unique link is checked (5 at a time, up to 150 links).
+1. Paste markdown, open a `.md` file, type a GitHub URL (`github.com/owner/repo`, a branch,
+   or a link to any `.md` file), or click **Summon a cursed README** for a demo.
+2. Click **Raise the Dead** (by day: **Check links**). Every unique link is checked (5 at a time, up to 150 links).
 3. Each link becomes a grave:
 
 | State | Meaning |
@@ -46,6 +63,8 @@ Built with [Kiro](https://kiro.dev) for **Kiroween 2026**, category **Resurrecti
 - **SSRF guard** (`lib/ssrf.ts`): http(s) only; the hostname is resolved and every address
   must be public unicast (no loopback, private, link-local, CGNAT, multicast or reserved
   ranges, including IPv4-mapped IPv6). The guard runs again on every redirect hop.
+- **GitHub input** (`lib/github.ts`): the README is fetched by the browser from the GitHub
+  REST API (or `raw.githubusercontent.com` for a file), never by our server.
 - **Wayback lookup** (`lib/wayback.ts`): the Availability API first, then the CDX API
   (only snapshots that returned HTTP 200). Archive links always use
   `https://web.archive.org/web/<timestamp>/<original>`.
@@ -64,7 +83,8 @@ Built with [Kiro](https://kiro.dev) for **Kiroween 2026**, category **Resurrecti
 ```bash
 npm install
 npm run dev     # http://localhost:3000
-npm test        # 193 unit + property-based tests (vitest + fast-check)
+npm test        # 202 unit + property-based tests (vitest + fast-check)
+npx tsx scripts/census.mts <folder-of-readmes> out.json   # graveyard census via the live API
 npm run build
 ```
 
@@ -76,7 +96,10 @@ npm run build
 .kiro/hooks/         README API sync, verify-on-stop, spooky copy check
 app/                 page, layout, styles, GET /api/link
 components/          MarkdownInput, Graveyard, Tombstone, ZombieHand, ResultPanel
-lib/                 framework-free logic: extract, rewrite, classify, ssrf, check, wayback, pool
+components/theme.ts  day/night state; Say.tsx renders copy for both faces
+lib/                 framework-free logic: extract, rewrite, classify, ssrf, check, wayback, pool, github
+scripts/census.mts   run folders of READMEs through the live API
+docs/CENSUS.md       results of the census (raw data in docs/census/)
 tests/               unit tests and property tests (*.property.test.ts)
 ```
 
@@ -122,8 +145,9 @@ Successful responses are cached at the edge for an hour (`s-maxage=3600, stale-w
 Kiro CLI wrote the spec (requirements, design with 8 correctness properties, a 17-task
 dependency graph), executed the first tasks with its task orchestrator, and ran two agent
 hooks during the build. Steering docs kept every run on the same rules. Kiro's monthly usage
-limit was reached during task 3.3; the remaining tasks were finished with Claude Code against
-the same spec. The full, honest account is in [docs/KIRO_WRITEUP.md](docs/KIRO_WRITEUP.md).
+limit was reached during task 3.3; the remaining tasks, and the later additions (GitHub
+input, day/night faces, census; recorded in the spec as requirements 10-11), were finished with
+Claude Code against the same spec. The full, honest account is in [docs/KIRO_WRITEUP.md](docs/KIRO_WRITEUP.md).
 
 ## Credits
 

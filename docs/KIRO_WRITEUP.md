@@ -1,5 +1,29 @@
 # How Kiro was used to build Link Necromancer
 
+## Summary for judges
+
+- **Spec-driven from the first line.** Kiro CLI's spec mode turned a one-page brief into 9 EARS
+  requirements, a design with 8 (now 9) correctness properties and a 17-task wave graph.
+  Kiro's task orchestrator then built the core (extractor, offset rewriter, classifier) with sub-agents.
+- **Steering carried the hard rule.** "Never rewrite markdown with `String.replace`" in
+  `tech.md` became, without prompting, an offset-based design and its own property (No Double Wrap).
+- **Two hooks ran for real during the build** (README API sync; type-check + tests on Stop),
+  with session ids and timestamps below.
+- **Property-based tests from the spec found a real bug** in the first extractor (links with a
+  title were silently skipped), shrunk to a one-line counterexample you can replay.
+- **Honest about the gap:** Kiro's monthly limit hit during task 3.3, and the credit form had
+  closed. The spec was complete enough that Claude Code finished tasks 3.3-17 from it without
+  redesigning anything; later additions were written back into the spec as requirements 10-11.
+
+| Kiro feature | how we used it | where to look |
+|---|---|---|
+| Spec mode (requirements-first) | brief → EARS requirements → design with correctness properties → task graph | `.kiro/specs/link-necromancer/` |
+| Task orchestrator + sub-agents | executed tasks 1, 2.1-2.5, 3.1, 3.2, 4.1 in dependency waves | `tasks.md`, `tasks.meta.json` |
+| Steering (always + fileMatch) | product scope, tech rules, layout, UI rules scoped to `*.tsx,*.css` | `.kiro/steering/` |
+| Agent hooks | `PostFileSave` README sync (fired), `Stop` verify gate (fired 3×), UI copy check (never fired) | `.kiro/hooks/` |
+| Kiro CLI headless (V3) | scripted, logged runs with `--trust-tools=fs_read,fs_write` only | below |
+| Property-based testing | every design property is a fast-check test | `tests/*.property.test.ts` |
+
 Everything here is what actually happened. Session ids and timestamps come from Kiro's local
 session store (`~/.kiro/sessions/`) and from the git history of this repo.
 
@@ -14,6 +38,7 @@ session store (`~/.kiro/sessions/`) and from the git history of this repo.
 | README `## API` section | **Kiro hook** (`readme-api-sync`) |
 | Type-check + test gate at the end of every Kiro session | **Kiro hook** (`verify-on-stop`) |
 | Tasks 3.3-17 (remaining property tests, SSRF guard, checker, Wayback, API, UI, deploy) | Claude Code, following Kiro's spec and steering, after the Kiro monthly usage limit was reached |
+| Last-day additions: GitHub URL input, day/night faces, graveyard census (requirements 10-11, tasks 18-20) | Claude Code; written into the spec and steering (`spooky-ui.md`, "Day face") alongside the code |
 
 The honest headline: **Kiro designed the whole project and wrote its core; the spec it wrote
 was good enough that a different agent could finish the build from it without redesigning
@@ -85,7 +110,7 @@ place):
 
 The design's correctness properties are implemented with **fast-check** (100+ runs each):
 identity, exact offsets, only-links-change, round trip, no double wrap, code is inert,
-classification is total, dedup preserves order, every link is found. 193 tests in total.
+classification is total, dedup preserves order, every link is found. 202 tests in total.
 
 What PBT caught:
 - **Property 6 (Code Is Inert)** failed on its first run with the shrunk counterexample
