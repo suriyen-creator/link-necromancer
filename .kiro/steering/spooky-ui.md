@@ -53,3 +53,13 @@ each card also has an icon and a text label.
 - Mobile first. Graveyard is a responsive grid (1 column on phones, 2–4 on desktop).
 - Summary bar at top of results: counts per state, e.g. `12 breathing · 5 risen · 2 lost · 1 restless`.
 - Long URLs truncate in the middle with the full URL in a tooltip / `title`.
+
+## Day face (added on the last day)
+
+The app opens as "LinkLint", a plain corporate link checker (light palette, system sans-serif,
+labels OK / Fixed / Broken / Unverified / Error). The light switch (bottom right) reveals the
+graveyard. Rules:
+- Both faces show the same data and do the same thing; only words, palette and decoration change.
+- Write copy for both faces with `<Say day night />`; never branch behaviour on the theme.
+- The day face may hint that something is wrong (a headline that glitches, a footer whisper),
+  but never in a way that hides information.

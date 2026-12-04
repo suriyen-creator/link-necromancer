@@ -29,6 +29,16 @@ export const STATE_LABELS: Record<GraveState, { label: string; subtitle: string 
   unknown: { label: 'Unmarked Grave', subtitle: 'We could not check this link' },
 };
 
+/** The same states in the plain words of the daytime (corporate) face of the app. */
+export const DAY_LABELS: Record<GraveState, { label: string; subtitle: string }> = {
+  pending: { label: 'Checking…', subtitle: 'Checking this link' },
+  alive: { label: 'OK', subtitle: 'Link works' },
+  risen: { label: 'Fixed', subtitle: 'Broken, replaced with an archived copy' },
+  lost: { label: 'Broken', subtitle: 'No archived copy found' },
+  restless: { label: 'Unverified', subtitle: 'Could not confirm it works' },
+  unknown: { label: 'Error', subtitle: 'We could not check this link' },
+};
+
 /** Can this link be swapped for an archived copy? */
 export function canResurrect(grave: Grave): boolean {
   return Boolean(grave.verdict?.snapshot && grave.verdict.status !== 'alive');

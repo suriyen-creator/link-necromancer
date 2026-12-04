@@ -10,6 +10,7 @@ import {
   resurrectedFilename,
   truncateMiddle,
   type Grave,
+  DAY_LABELS,
 } from '../lib/verdict';
 
 const snap = { url: 'https://web.archive.org/web/2020/https://x/', timestamp: '2020-01-01T00:00:00Z' };
@@ -104,5 +105,14 @@ describe('helpers', () => {
         }
       })
     );
+  });
+});
+
+describe('DAY_LABELS', () => {
+  it('names every state in plain words, with no graveyard vocabulary', () => {
+    for (const [state, { label, subtitle }] of Object.entries(DAY_LABELS)) {
+      expect(label, state).toBeTruthy();
+      expect(`${label} ${subtitle}`.toLowerCase()).not.toMatch(/dead|grave|soul|spirit|risen|breath/);
+    }
   });
 });

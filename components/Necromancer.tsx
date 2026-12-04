@@ -2,6 +2,7 @@
 
 import { useMemo, useRef, useState } from "react";
 import { extractLinks, uniqueUrls } from "@/lib/extract";
+import { fetchGithubMarkdown, parseGithubSource } from "@/lib/github";
 import { runWithConcurrency } from "@/lib/pool";
 import { SAMPLE_FILENAME, SAMPLE_MARKDOWN } from "@/lib/sample";
 import type { LinkVerdict } from "@/lib/types";
@@ -51,6 +52,21 @@ export function Necromancer() {
     setMarkdown(value);
     if (name !== undefined) setFilename(name);
     setMessage(null);
+  }
+
+  async function loadGithub(input: string) {
+    setMessage(null);
+    const source = parseGithubSource(input);
+    if (!source) {
+      setMessage("That doesn't look like a GitHub repository or a markdown file on GitHub (try github.com/owner/repo).");
+      return;
+    }
+    try {
+      const { markdown: md, filename: name } = await fetchGithubMarkdown(source);
+      changeMarkdown(md, name);
+    } catch (err) {
+      setMessage(err instanceof Error && err.message ? err.message : "Could not fetch from GitHub.");
+    }
   }
 
   async function raise() {
@@ -118,6 +134,7 @@ export function Necromancer() {
         value={markdown}
         onChange={changeMarkdown}
         onLoadSample={() => changeMarkdown(SAMPLE_MARKDOWN, SAMPLE_FILENAME)}
+        onLoadGithub={loadGithub}
         onCheck={raise}
         onCancel={cancel}
         running={running}
@@ -136,7 +153,7 @@ export function Necromancer() {
         <>
           {stale && (
             <p className="mt-10 text-sm text-candle">
-              You edited the markdown after the ritual. The repaired file below is based on the version that was checked; raise the dead again to refresh it.
+              You edited the markdown after the check. The repaired file below is based on the version that was checked; check again to refresh it.
             </p>
           )}
           <ResultPanel

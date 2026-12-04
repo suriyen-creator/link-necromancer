@@ -388,10 +388,26 @@ This plan builds Link Necromancer as a thin vertical slice first: types → extr
   - Verify no console errors in browser
   - Ensure all tests pass, ask the user if questions arise
 
+- [x] 18. Load markdown from a GitHub URL (post-spec addition)
+  - `lib/github.ts`: `parseGithubSource` (repo, tree, blob and raw URLs) and `fetchGithubMarkdown` (REST API README endpoint, base64 → UTF-8; raw files fetched directly)
+  - Input field above the textarea; errors shown in the existing alert
+  - Unit tests for parsing, decoding and error messages (`tests/github.test.ts`)
+  - _Requirements: 10.1-10.5_
+
+- [x] 19. Day and night faces (post-spec addition)
+  - `<html data-theme>` with an inline boot script; `Say` renders both copies and CSS hides one
+  - Light switch with lightning transition; flashlight and hidden epitaphs at night
+  - `DAY_LABELS` in `lib/verdict.ts`, tested to contain no graveyard vocabulary
+  - Verified desktop and mobile in both faces with no console errors
+  - _Requirements: 11.1-11.5_
+
+- [x] 20. Graveyard census
+  - `scripts/census.mts` runs folders of READMEs through the live API; results and method in `docs/CENSUS.md`
+
 ## Who executed which task
 
 - Tasks 1, 2.1-2.5, 3.1, 3.2 and 4.1 were executed by Kiro (CLI, spec task orchestrator); see `tasks.meta.json` for the execution history.
-- Kiro's monthly usage limit was reached during task 3.3. The remaining tasks were implemented by Claude Code, following this spec, its properties and the steering files. Spec changes made along the way are recorded in place: Property 9 (task 2.6) and requirement 6.9/6.12 (restless links keep their own label).
+- Kiro's monthly usage limit was reached during task 3.3. The remaining tasks were implemented by Claude Code, following this spec, its properties and the steering files. Spec changes made along the way are recorded in place: Property 9 (task 2.6), requirement 6.9/6.12 (restless links keep their own label), and the post-spec additions Requirements 10-11 / tasks 18-20, recorded in the spec on the day they were built.
 
 ## Notes
 

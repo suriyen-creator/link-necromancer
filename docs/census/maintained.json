@@ -1,0 +1,4836 @@
+[
+  {
+    "repo": "angular/angular.js",
+    "total": 16,
+    "checked": 16,
+    "alive": 12,
+    "dead": 3,
+    "restless": 1,
+    "blocked": 0,
+    "error": 0,
+    "risen": 3,
+    "secs": 5,
+    "rows": [
+      {
+        "url": "https://circleci.com/gh/angular/angular.js/tree/master.svg?style=shield",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://circleci.com/gh/angular/workflows/angular.js/tree/master",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://docs.angularjs.org/misc/version-support-status",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://angular.io",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://docs.angularjs.org/tutorial",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://docs.angularjs.org/api",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://docs.angularjs.org/guide",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://docs.angularjs.org",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://dashboard.angularjs.org",
+        "status": "dead",
+        "error": "Domain does not resolve",
+        "snapshot": "https://web.archive.org/web/20170703234250/https://dashboard.angularjs.org"
+      },
+      {
+        "url": "https://github.com/angular/angular.js/blob/master/CONTRIBUTING.md",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://goo.gle/angularjs-end-of-life",
+        "status": "restless",
+        "code": 403,
+        "snapshot": null
+      },
+      {
+        "url": "https://github.com/angular/angular.js/blob/master/DEVELOPERS.md",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Model%E2%80%93view%E2%80%93controller",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://github.com/igrigorik/ga-beacon",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://ga-beacon.appspot.com/UA-8594346-11/angular.js/README.md?pixel",
+        "status": "dead",
+        "code": 503,
+        "snapshot": "https://web.archive.org/web/20210723101118/https://ga-beacon.appspot.com/UA-8594346-11/angular.js/README.md?pixel"
+      },
+      {
+        "url": "https://angularjs.org",
+        "status": "dead",
+        "code": 404,
+        "snapshot": "https://web.archive.org/web/20261028044709/https://angularjs.org"
+      }
+    ]
+  },
+  {
+    "repo": "bower/bower",
+    "total": 23,
+    "checked": 23,
+    "alive": 21,
+    "dead": 0,
+    "restless": 2,
+    "blocked": 0,
+    "error": 0,
+    "risen": 0,
+    "secs": 4,
+    "rows": [
+      {
+        "url": "https://yarnpkg.com/",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://github.com/bower/bower/workflows/build/badge.svg",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://opencollective.com/bower/backers/badge.svg",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://opencollective.com/bower/sponsors/badge.svg",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://webpack.js.org/",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://github.com/bower/bower/actions?query=branch%3Amaster",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://parceljs.org/",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "http://bower.io",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "http://bower.io/search/",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "http://nodejs.org/",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "http://git-scm.com/",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "http://bower.io/docs/api/",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "http://gruntjs.com/",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "http://requirejs.org/",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "http://gulpjs.com/",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "http://git-for-windows.github.io/",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "http://bower.io/docs/config",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://github.com/bower/bower/issues",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://github.com/bower/bower/graphs/contributors",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "http://stackoverflow.com/questions/tagged/bower",
+        "status": "restless",
+        "code": 403,
+        "snapshot": "https://web.archive.org/web/20260130041927/http://stackoverflow.com/questions/tagged/bower"
+      },
+      {
+        "url": "http://npmjs.org/",
+        "status": "restless",
+        "code": 403,
+        "snapshot": "https://web.archive.org/web/20141205134954/http://npmjs.org/"
+      },
+      {
+        "url": "https://github.com/bower/bower/wiki/Report-a-Bug",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://opencollective.com/bower#backer",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      }
+    ]
+  },
+  {
+    "repo": "expressjs/express",
+    "total": 87,
+    "checked": 87,
+    "alive": 83,
+    "dead": 0,
+    "restless": 3,
+    "blocked": 1,
+    "error": 0,
+    "risen": 0,
+    "secs": 14,
+    "rows": [
+      {
+        "url": "https://nodejs.org/en/download/",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://nodejs.org/en/",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://nodejs.org",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://docs.npmjs.com/creating-a-package-json-file",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://expressjs.com/",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://expressjs.com/en/starter/installing.html",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://docs.npmjs.com/downloading-and-installing-packages-locally",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://www.npmjs.com/",
+        "status": "restless",
+        "code": 403,
+        "snapshot": "https://web.archive.org/web/20261122101220/https://www.npmjs.com/"
+      },
+      {
+        "url": "https://github.com/expressjs",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://expressjs.com/en/guide/migrating-5",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://github.com/expressjs/discussions",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "http://localhost:3000",
+        "status": "blocked",
+        "error": "Requests to localhost are not allowed"
+      },
+      {
+        "url": "https://github.com/expressjs/generator",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://github.com/expressjs/express/security/policy",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://github.com/ladjs/consolidate",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://github.com/expressjs/expressjs.com",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://github.com/expressjs/discussions/blob/HEAD/docs/GOVERNANCE.md",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://github.com/expressjs/express/graphs/contributors",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://github.com/tj",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://github.com/wesleytodd",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://github.com/UlisesGascon",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://github.com/LinusU",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://github.com/jonchurch",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://github.com/blakeembrey",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://github.com/sheplu",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://github.com/crandmck",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://github.com/dougwilson",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://github.com/hacksparrow",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://github.com/ctcpip",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://github.com/niftylettuce",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://github.com/troygoode",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://github.com/jonathanong",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://github.com/bjohansebas",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://github.com/aravindvnair99",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://github.com/carpasse",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://github.com/CBID2",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://github.com/IamLizu",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://github.com/Phillip9587",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://github.com/rxmarbles",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://github.com/efekrskl",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://github.com/krzysdz",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://github.com/GroophyLifefor",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://github.com/AuggieH",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://github.com/MohammadXroid",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://github.com/G-Rath",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://github.com/NotMoni",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://github.com/NawafSwe",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://github.com/VigneshMurugan",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://github.com/davidmashe",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://github.com/e-l-i-s-e",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://github.com/digitaIfabric",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://github.com/fed135",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://github.com/getspooky",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://github.com/firmanJS",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://github.com/ghousemohamed",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://github.com/ghinks",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://github.com/gireeshpunathil",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://github.com/jake32321",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://github.com/lekanikotun",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://github.com/marsonya",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://github.com/mastermatt",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://github.com/maxakuru",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://github.com/mlrawlings",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://github.com/rodion-arr",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://github.com/tarunyadav1",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://github.com/enyoghasim",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://github.com/tunniclm",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://github.com/0ss",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://github.com/ejcheng",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://github.com/dakshkhetan",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://github.com/dpopp07",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://github.com/mertcanaltin",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://github.com/3imed-jaberi",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://github.com/Sushmeet",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://img.shields.io/coverallsCoverage/github/expressjs/express?branch=master",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://img.shields.io/github/actions/workflow/status/expressjs/express/ci.yml?branch=master&label=ci",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://img.shields.io/npm/dm/express",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://coveralls.io/r/expressjs/express?branch=master",
+        "status": "restless",
+        "code": 403,
+        "snapshot": null
+      },
+      {
+        "url": "https://github.com/expressjs/express/actions/workflows/ci.yml",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://github.com/lucasraziel",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://npmcharts.com/compare/express?minimal=true",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://api.scorecard.dev/projects/github.com/expressjs/express/badge",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://img.shields.io/npm/v/express",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://ossf.github.io/scorecard-visualizer/#/projects/github.com/expressjs/express",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://github.com/expressjs/.github/blob/HEAD/CODE_OF_CONDUCT.md",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://github.com/expressjs/.github/blob/HEAD/CONTRIBUTING.md",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://npmjs.org/package/express",
+        "status": "restless",
+        "code": 403,
+        "snapshot": "https://web.archive.org/web/20141205204328/https://npmjs.org/package/express"
+      }
+    ]
+  },
+  {
+    "repo": "facebook/react",
+    "total": 30,
+    "checked": 30,
+    "alive": 29,
+    "dead": 0,
+    "restless": 1,
+    "blocked": 0,
+    "error": 0,
+    "risen": 0,
+    "secs": 4,
+    "rows": [
+      {
+        "url": "https://react.dev/",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://img.shields.io/badge/license-MIT-blue.svg",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://img.shields.io/npm/v/react.svg?style=flat",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://github.com/react/react/blob/main/LICENSE",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://github.com/react/react/actions/workflows/runtime_build_and_test.yml/badge.svg",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://github.com/react/react/actions/workflows/compiler_typescript.yml/badge.svg?branch=main",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://img.shields.io/badge/PRs-welcome-brightgreen.svg",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://github.com/react/react/actions/workflows/runtime_build_and_test.yml",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://legacy.reactjs.org/docs/how-to-contribute.html#your-first-pull-request",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://nodejs.org/en",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://reactnative.dev/",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://react.dev/learn",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://github.com/react/react/actions/workflows/compiler_typescript.yml",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://react.dev/learn/add-react-to-an-existing-project",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://react.dev/learn/start-a-new-react-project",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://react.dev/learn/tutorial-tic-tac-toe",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://react.dev/learn/thinking-in-react",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://react.dev/learn/installation",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://react.dev/learn/adding-interactivity",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://react.dev/learn/describing-the-ui",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://react.dev/learn/managing-state",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://react.dev/learn/escape-hatches",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://react.dev/community",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://react.dev/reference/react",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://legacy.reactjs.org/docs/how-to-contribute.html",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://react.dev/learn#writing-markup-with-jsx",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://github.com/reactjs/react.dev",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://github.com/react/react/labels/good%20first%20issue",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://code.fb.com/codeofconduct",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://www.npmjs.com/package/react",
+        "status": "restless",
+        "code": 403,
+        "snapshot": "https://web.archive.org/web/20260226023748/https://www.npmjs.com/package/react"
+      }
+    ]
+  },
+  {
+    "repo": "gruntjs/grunt",
+    "total": 8,
+    "checked": 8,
+    "alive": 8,
+    "dead": 0,
+    "restless": 0,
+    "blocked": 0,
+    "error": 0,
+    "risen": 0,
+    "secs": 1,
+    "rows": [
+      {
+        "url": "https://gruntjs.com/builtwith.svg",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://gruntjs.com/",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://qunitjs.com/",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://qunitjs.com/testedwith.svg",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://gruntjs.com/contributing",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://app.fossa.io/api/projects/git%2Bhttps%3A%2F%2Fgithub.com%2Fgruntjs%2Fgrunt.svg?type=shield",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://www.herodevs.com/support/grunt-nes",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://app.fossa.io/projects/git%2Bhttps%3A%2F%2Fgithub.com%2Fgruntjs%2Fgrunt?ref=badge_shield",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      }
+    ]
+  },
+  {
+    "repo": "h5bp/html5-boilerplate",
+    "total": 19,
+    "checked": 19,
+    "alive": 17,
+    "dead": 0,
+    "restless": 2,
+    "blocked": 0,
+    "error": 0,
+    "risen": 0,
+    "secs": 3,
+    "rows": [
+      {
+        "url": "https://img.shields.io/badge/license-MIT-lightgrey.svg",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://html5boilerplate.com/",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://github.com/h5bp/html5-boilerplate/workflows/Build%20status/badge.svg",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://github.com/h5bp/html5-boilerplate/blob/main/LICENSE.txt",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://img.shields.io/npm/dt/html5-boilerplate.svg",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://img.shields.io/github/stars/h5bp/html5-boilerplate.svg?label=GitHub%20Stars",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://www.npmjs.com/package/html5-boilerplate",
+        "status": "restless",
+        "code": 403,
+        "snapshot": "https://web.archive.org/web/20250812110819/https://www.npmjs.com/package/html5-boilerplate"
+      },
+      {
+        "url": "https://github.com/h5bp/html5-boilerplate",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://github.com/h5bp/html5-boilerplate/actions?query=workflow%3A%22Build+status%22+branch%3Amain",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://github.com/h5bp/html5-boilerplate#quick-start",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://www.npmjs.com/",
+        "status": "restless",
+        "code": 403,
+        "snapshot": "https://web.archive.org/web/20261122101220/https://www.npmjs.com/"
+      },
+      {
+        "url": "https://yarnpkg.com/",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://github.com/h5bp/html5-boilerplate/blob/main/gulpfile.mjs",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://webpack.js.org/",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://github.com/vuejs/core",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://github.com/h5bp/html5-boilerplate/releases/download/v9.0.0/html5-boilerplate_v9.0.0.zip",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://browsersl.ist/#q=defaults",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://github.com/h5bp/create-html5-boilerplate",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://github.com/h5bp/html5-boilerplate-template",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      }
+    ]
+  },
+  {
+    "repo": "jashkenas/backbone",
+    "total": 9,
+    "checked": 9,
+    "alive": 8,
+    "dead": 0,
+    "restless": 1,
+    "blocked": 0,
+    "error": 0,
+    "risen": 0,
+    "secs": 1,
+    "rows": [
+      {
+        "url": "https://backbonejs.org",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://matrix.to/#/#jashkenas_backbone:gitter.im",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://groups.google.com/g/backbonejs",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://stackoverflow.com/questions/tagged/backbone.js",
+        "status": "restless",
+        "code": 403,
+        "snapshot": "https://web.archive.org/web/20260725151326/https://stackoverflow.com/questions/tagged/backbone.js"
+      },
+      {
+        "url": "https://saucelabs.com",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://github.com/jashkenas/backbone/graphs/contributors",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://github.com/broofa",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://github.com/documentcloud",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://github.com/jashkenas/backbone/issues",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      }
+    ]
+  },
+  {
+    "repo": "jquery/jquery",
+    "total": 27,
+    "checked": 27,
+    "alive": 25,
+    "dead": 2,
+    "restless": 0,
+    "blocked": 0,
+    "error": 0,
+    "risen": 2,
+    "secs": 10,
+    "rows": [
+      {
+        "url": "https://jquery.com/download/",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://jquery.com/",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://matrix.to/#/#jquery_meeting:gitter.im",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://blog.jquery.com/2026/01/17/jquery-4-0-0/",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://meetings.jquery.org/category/core/",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://www.herodevs.com/support/jquery-nes?utm_source=jQuery&utm_medium=link&utm_campaign=eol_support_jQuery",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://tuxcare.com/lp/click-jquery-support/",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://jquery.com/support/",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://bugs.jquery.com/",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://contribute.jquery.org/",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://jquery.com/browser-support/",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://nodejs.org/en/download/",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://contribute.jquery.org/style-guide/js/",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://contribute.jquery.org/code/",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://git-scm.com/downloads",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://brew.sh/",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Modules",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://help.github.com/en/github/creating-cloning-and-archiving-repositories/cloning-a-repository",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://github.com/jquery/jquery/blob/main/src/selector-native.js",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://www.linux.com/training-tutorials/easy-lamp-server-installation/",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://www.mamp.info/en/downloads/",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://api.qunitjs.com",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://www.wampserver.com/en/",
+        "status": "dead",
+        "code": 410,
+        "snapshot": "https://web.archive.org/web/20260716161944/https://www.wampserver.com/en/"
+      },
+      {
+        "url": "https://web.libera.chat/",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://forum.jquery.com/developing-jquery-core",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://github.com/jquery/jquery/blob/main/test/data/testinit.js",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://code.google.com/p/mongoose/",
+        "status": "dead",
+        "code": 503,
+        "snapshot": "https://web.archive.org/web/20170327065651/https://code.google.com/p/mongoose/"
+      }
+    ]
+  },
+  {
+    "repo": "lodash/lodash",
+    "total": 27,
+    "checked": 27,
+    "alive": 19,
+    "dead": 0,
+    "restless": 8,
+    "blocked": 0,
+    "error": 0,
+    "risen": 0,
+    "secs": 8,
+    "rows": [
+      {
+        "url": "https://lodash.com/",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://lodash.com/docs",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://github.com/lodash/lodash/wiki",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://github.com/lodash/lodash/wiki/FP-Guide",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://github.com/lodash/lodash/blob/main/.github/CONTRIBUTING.md",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://twitter.com/bestiejs",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://github.com/openjs-foundation/cross-project-council/blob/main/CODE_OF_CONDUCT.md",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://github.com/lodash/lodash/blob/HEAD/GOVERNANCE.md",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://openjsf.org/blog/sta-supports-lodash",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://raw.githubusercontent.com/lodash/lodash/4.18.1/dist/lodash.core.js",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://github.com/umdjs/umd",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://raw.githubusercontent.com/lodash/lodash/4.18.1/dist/lodash.core.min.js",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://raw.githubusercontent.com/lodash/lodash/4.18.1/dist/lodash.js",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://raw.githubusercontent.com/lodash/lodash/4.18.1/dist/lodash.min.js",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://raw.githubusercontent.com/lodash/lodash/4.18.1/LICENSE",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://lodash.com/custom-builds",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://www.jsdelivr.com/projects/lodash",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://github.com/lodash/lodash/wiki/build-differences",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://gitter.im/lodash/lodash",
+        "status": "restless",
+        "code": 200,
+        "error": "Redirects to the homepage of another site",
+        "snapshot": "https://web.archive.org/web/20221209013917/https://gitter.im/lodash/lodash"
+      },
+      {
+        "url": "https://www.npmjs.com/package/lodash",
+        "status": "restless",
+        "code": 403,
+        "snapshot": "https://web.archive.org/web/20260211003952/https://www.npmjs.com/package/lodash"
+      },
+      {
+        "url": "https://www.npmjs.com/package/lodash-es",
+        "status": "restless",
+        "code": 403,
+        "snapshot": "https://web.archive.org/web/20251117205547/https://www.npmjs.com/package/lodash-es"
+      },
+      {
+        "url": "https://www.npmjs.com/package/lodash-webpack-plugin",
+        "status": "restless",
+        "code": 403,
+        "snapshot": "https://web.archive.org/web/20250917232011/https://www.npmjs.com/package/lodash-webpack-plugin"
+      },
+      {
+        "url": "https://www.npmjs.com/package/babel-plugin-lodash",
+        "status": "restless",
+        "code": 403,
+        "snapshot": "https://web.archive.org/web/20251206072351/https://www.npmjs.com/package/babel-plugin-lodash"
+      },
+      {
+        "url": "https://github.com/lodash/lodash/tree/npm/fp",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://www.npmjs.com/package/lodash-cli",
+        "status": "restless",
+        "code": 403,
+        "snapshot": "https://web.archive.org/web/20250806203036/https://www.npmjs.com/package/lodash-cli"
+      },
+      {
+        "url": "https://www.npmjs.com/package/lodash-amd",
+        "status": "restless",
+        "code": 403,
+        "snapshot": "https://web.archive.org/web/20250902141550/https://www.npmjs.com/package/lodash-amd"
+      },
+      {
+        "url": "https://www.npmjs.com/browse/keyword/lodash-modularized",
+        "status": "restless",
+        "code": 403,
+        "snapshot": "https://web.archive.org/web/20171113002952/https://www.npmjs.com/browse/keyword/lodash-modularized"
+      }
+    ]
+  },
+  {
+    "repo": "moment/moment",
+    "total": 23,
+    "checked": 23,
+    "alive": 20,
+    "dead": 0,
+    "restless": 3,
+    "blocked": 0,
+    "error": 0,
+    "risen": 0,
+    "secs": 4,
+    "rows": [
+      {
+        "url": "https://momentjs.com/docs/",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://momentjs.com/",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://momentjs.com/news/",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://www.linuxfoundation.org/",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://openjsf.org/",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://trademark-policy.openjsf.org/",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://bylaws.openjsf.org/",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://trademark-list.openjsf.org/",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://www.linuxfoundation.org/cookies/",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://terms-of-use.openjsf.org/",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://code-of-conduct.openjsf.org/",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://privacy-policy.openjsf.org/",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://img.shields.io/badge/license-MIT-blue.svg?style=flat",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://img.shields.io/npm/dm/moment.svg?style=flat",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://img.shields.io/npm/v/moment.svg?style=flat",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://npmcharts.com/compare/moment?minimal=true",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://npmjs.org/package/moment",
+        "status": "restless",
+        "code": 403,
+        "snapshot": "https://web.archive.org/web/20141206005605/https://npmjs.org/package/moment"
+      },
+      {
+        "url": "https://coveralls.io/repos/moment/moment/badge.svg?branch=develop",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://app.fossa.io/api/projects/custom%2B20126%2Fgithub.com%2Fmoment%2Fmoment.svg?type=shield",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://ai-coding-assistants-policy.openjsf.org/",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://app.fossa.io/projects/custom%2B20126%2Fgithub.com%2Fmoment%2Fmoment?ref=badge_shield",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://coveralls.io/r/moment/moment?branch=develop",
+        "status": "restless",
+        "code": 403,
+        "snapshot": null
+      },
+      {
+        "url": "https://stackoverflow.com/questions/tagged/momentjs",
+        "status": "restless",
+        "code": 403,
+        "snapshot": "https://web.archive.org/web/20261011155400/https://stackoverflow.com/questions/tagged/momentjs"
+      }
+    ]
+  },
+  {
+    "repo": "mrdoob/three.js",
+    "total": 19,
+    "checked": 19,
+    "alive": 15,
+    "dead": 1,
+    "restless": 3,
+    "blocked": 0,
+    "error": 0,
+    "risen": 1,
+    "secs": 6,
+    "rows": [
+      {
+        "url": "https://threejs.org/manual/",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://threejs.org/docs/",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://threejs.org/examples/",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://github.com/mrdoob/three.js/wiki",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://github.com/mrdoob/three.js/wiki/Migration-Guide",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://discourse.threejs.org/",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://discord.gg/56GBJwAnUS",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://stackoverflow.com/questions/tagged/three.js",
+        "status": "restless",
+        "code": 403,
+        "snapshot": "https://web.archive.org/web/20261203173630/https://stackoverflow.com/questions/tagged/three.js"
+      },
+      {
+        "url": "https://jsfiddle.net/w43x5Lgh/",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://img.shields.io/npm/v/three",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://bundlephobia.com/result?p=three",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://img.shields.io/npm/dw/three",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://data.jsdelivr.com/v1/package/npm/three/badge?style=rounded",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://www.npmtrends.com/three",
+        "status": "restless",
+        "code": 429,
+        "snapshot": "https://web.archive.org/web/20261028133726/https://www.npmtrends.com/three"
+      },
+      {
+        "url": "https://github.com/mrdoob/three.js/releases",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://www.jsdelivr.com/package/npm/three",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://img.shields.io/discord/685241246557667386",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://badgen.net/bundlephobia/minzip/three",
+        "status": "dead",
+        "code": 502,
+        "snapshot": "https://web.archive.org/web/20260826144426/https://badgen.net/bundlephobia/minzip/three"
+      },
+      {
+        "url": "https://www.npmjs.com/package/three",
+        "status": "restless",
+        "code": 403,
+        "snapshot": "https://web.archive.org/web/20260404194846/https://www.npmjs.com/package/three"
+      }
+    ]
+  },
+  {
+    "repo": "request/request",
+    "total": 63,
+    "checked": 63,
+    "alive": 56,
+    "dead": 4,
+    "restless": 3,
+    "blocked": 0,
+    "error": 0,
+    "risen": 4,
+    "secs": 11,
+    "rows": [
+      {
+        "url": "https://img.shields.io/travis/request/request/master.svg?style=flat-square",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://travis-ci.org/request/request",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://img.shields.io/codecov/c/github/request/request.svg?style=flat-square",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://codecov.io/github/request/request?branch=master",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://nodei.co/npm/request.png?downloads=true&downloadRank=true&stars=true",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://img.shields.io/david/request/request.svg?style=flat-square",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://img.shields.io/coveralls/request/request.svg?style=flat-square",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://nodei.co/npm/request/",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://snyk.io/test/npm/request/badge.svg?style=flat-square",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://img.shields.io/badge/gitter-join_chat-blue.svg?style=flat-square",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://david-dm.org/request/request",
+        "status": "dead",
+        "error": "Connection refused",
+        "snapshot": "https://web.archive.org/web/20250124121808/https://david-dm.org/request/request"
+      },
+      {
+        "url": "https://snyk.io/test/npm/request",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://coveralls.io/r/request/request",
+        "status": "restless",
+        "code": 403,
+        "snapshot": "https://web.archive.org/web/20150501151112/https://coveralls.io/r/request/request"
+      },
+      {
+        "url": "https://nodejs.org/api/http.html#http_class_http_incomingmessage",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://github.com/request/request-promise",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://github.com/petkaantonov/bluebird",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://github.com/request/request/issues/3142",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://github.com/request/request-promise-native",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://nodejs.org/api/util.html#util_util_promisify_original",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://github.com/request/request-promise-any",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://www.npmjs.com/package/any-promise",
+        "status": "restless",
+        "code": 403,
+        "snapshot": "https://web.archive.org/web/20250830073723/https://www.npmjs.com/package/any-promise"
+      },
+      {
+        "url": "https://github.com/form-data/form-data",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "http://www.ietf.org/rfc/rfc1738.txt",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://gitter.im/request/request?utm_source=badge",
+        "status": "restless",
+        "code": 200,
+        "error": "Redirects to the homepage of another site",
+        "snapshot": "https://web.archive.org/web/20221126124958/https://gitter.im/request/request?utm_source=badge"
+      },
+      {
+        "url": "https://github.com/felixge",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://tools.ietf.org/html/rfc5849",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://tools.ietf.org/html/rfc5849#section-3.4.2",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://tools.ietf.org/html/rfc5849#section-3.4.3",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "http://oauth.net/core/1.0/#anchor22",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/HTTP_tunnel",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "http://oauth.net/core/1.0/#consumer_req_param",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Unix_domain_socket",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://oauth.googlecode.com/svn/spec/ext/body_hash/1.0/oauth-bodyhash.html",
+        "status": "dead",
+        "code": 404,
+        "snapshot": "https://web.archive.org/web/20160505053703/https://oauth.googlecode.com/svn/spec/ext/body_hash/1.0/oauth-bodyhash.html"
+      },
+      {
+        "url": "https://nodejs.org/docs/v0.12.0/api/querystring.html#querystring_querystring_parse_str_sep_eq_options",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://github.com/hapijs/qs#parsing-objects",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://github.com/hapijs/qs#stringifying",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://nodejs.org/docs/v0.12.0/api/querystring.html#querystring_querystring_stringify_obj_sep_eq_options",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Chunked_transfer_encoding",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/JSON/stringify",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/JSON/parse",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://github.com/hueniverse/hawk#usage-example",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://github.com/hueniverse/hawk",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "http://nodejs.org/api/buffer.html#buffer_buffer",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://api.some-server.com",
+        "status": "dead",
+        "error": "Domain does not resolve",
+        "snapshot": "https://web.archive.org/web/20231210020736/https://api.some-server.com"
+      },
+      {
+        "url": "https://github.com/joyent/node-http-signature/blob/master/http_signing.md",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "http://nodejs.org/api/tls.html#tls_tls_connect_options_callback",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://github.com/joyent/node-http-signature",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://nodejs.org/api/http.html#http_event_socket",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/HTTP_tunnel#HTTP_CONNECT_tunneling",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "http://www.sekuda.com/overriding_the_default_linux_kernel_20_second_tcp_socket_connect_timeout",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "http://how2ssl.com/articles/working_with_pem_files/",
+        "status": "dead",
+        "error": "TLS certificate error",
+        "snapshot": "https://web.archive.org/web/20181211175400/http://how2ssl.com/articles/working_with_pem_files/"
+      },
+      {
+        "url": "https://nodejs.org/api/net.html#net_event_lookup",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://nodejs.org/api/net.html#net_event_connect",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://nodejs.org/api/http.html#http_event_response",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "http://nodejs.org/api/http.html#http_class_http_clientrequest",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://tools.ietf.org/html/rfc7230#section-3.2",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "http://www.softwareishard.com/blog/har-12-spec/#request",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://github.com/request/forever-agent",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "http://linux.die.net/man/2/connect",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://github.com/request/request-debug",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://github.com/mitsuru/tough-cookie-filestore",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://github.com/SalesforceEng/tough-cookie#api",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://github.com/SalesforceEng/tough-cookie",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      }
+    ]
+  },
+  {
+    "repo": "sindresorhus/awesome-nodejs",
+    "total": 596,
+    "checked": 150,
+    "alive": 149,
+    "dead": 1,
+    "restless": 0,
+    "blocked": 0,
+    "error": 0,
+    "risen": 1,
+    "secs": 29,
+    "rows": [
+      {
+        "url": "https://nodejs.org",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://nodejs.org/dist/latest/docs/api/",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://github.com/mafintosh/peerflix",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://github.com/nodejs/node",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://github.com/webtorrent/webtorrent",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://github.com/ipfs/helia",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://github.com/stackgl",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://github.com/bitcoinjs/bitcoinjs-lib",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://github.com/mafintosh/peerwiki",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://github.com/bitpay/bitcore",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://github.com/mafintosh/peercast",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://github.com/foliojs/pdfkit",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://github.com/Turfjs/turf",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://github.com/mafintosh/webcat",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://github.com/NodeOS/NodeOS",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://github.com/BrainJS/brain.js",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://github.com/yodaos-project/yodaos",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://github.com/alibaba/pipcook",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://github.com/cytoscape/cytoscape.js",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://github.com/SheetJS/sheetjs",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://github.com/creationix/js-git",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://github.com/isomorphic-git/isomorphic-git",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://github.com/sindresorhus/np",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://github.com/sindresorhus/npm-name",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://github.com/sindresorhus/gh-home",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://github.com/sindresorhus/trash",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://github.com/sindresorhus/speed-test",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://github.com/sindresorhus/npm-home",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://github.com/sindresorhus/pageres",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://github.com/sindresorhus/cpy",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://github.com/MrRio/vtop",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://github.com/sindresorhus/empty-trash",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://github.com/sindresorhus/is-up",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://github.com/sindresorhus/public-ip",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://github.com/sindresorhus/is-online",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://github.com/sindresorhus/clipboard-cli",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://github.com/xojs/xo",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://github.com/eslint/eslint",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://github.com/http-party/http-server",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://github.com/alanshaw/david",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://github.com/tapio/live-server",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://github.com/kessler/node-bcat",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://github.com/pawurb/normit",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://github.com/sindresorhus/fkill-cli",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://github.com/danielstjules/pjs",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://github.com/davglass/license-checker",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://github.com/sindresorhus/wallpaper",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://github.com/juliangruber/browser-run",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://github.com/sindresorhus/tmpin",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://github.com/hatashiro/pen",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://github.com/sindresorhus/dark-mode",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://github.com/samverschueren/mobicon-cli",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://github.com/Javascipt/Jsome",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://github.com/samverschueren/mobisplash-cli",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://github.com/rtfpessoa/diff2html-cli",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://github.com/kucherenko/jscpd",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://github.com/victorb/trymodule",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://github.com/Raathigesh/Atmo",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://github.com/siddharthkp/auto-install",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://github.com/siddharthkp/cost-of-modules",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://github.com/marionebl/svg-term-cli",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://github.com/localtunnel/localtunnel",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://github.com/themerdev/themer",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://github.com/aksakalli/gtop",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://github.com/mixn/carbon-now-cli",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://github.com/klaussinani/taskbook",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://github.com/voidcosmos/npkill",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://github.com/xxczaki/cash-cli",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://github.com/brandonweiss/discharge",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://github.com/reactivex/rxjs",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://github.com/mout/mout",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://github.com/ramda/ramda",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://github.com/immutable-js/immutable-js",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://github.com/lodash/lodash",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://github.com/sindresorhus/got",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://github.com/kefirjs/kefir",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://github.com/nodejs/undici",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://github.com/sindresorhus/ky-universal",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://github.com/node-fetch/node-fetch",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://github.com/micromata/http-fake-backend",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://github.com/visionmedia/superagent",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://github.com/axios/axios",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://github.com/khaosdoctor/gotql",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://github.com/gajus/global-agent",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://github.com/lukechilds/cacheable-request",
+        "status": "dead",
+        "code": 404,
+        "snapshot": "https://web.archive.org/web/20220217123829/https://github.com/lukechilds/cacheable-request"
+      },
+      {
+        "url": "https://github.com/sinedied/smoke",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://github.com/simov/purest",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://github.com/debug-js/debug",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://github.com/valyouw/njstrace",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://github.com/mafintosh/why-is-node-running",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://github.com/joyent/node-vstream",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://github.com/watson/stackman",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://github.com/davidmarkclements/0x",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://github.com/alidavut/locus",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://github.com/automation-stack/ctrace",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://github.com/andywer/leakage",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://github.com/sfninja/thetool",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://github.com/nodejs/llnode",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://github.com/slanatech/swagger-stats",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://github.com/june07/nim",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://github.com/statsd/statsd",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://github.com/immobiliare/dats",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://github.com/pinojs/pino",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://github.com/watson/console-log-level",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://github.com/winstonjs/winston",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://github.com/guigrpa/storyboard",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://github.com/chalk/chalk",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://github.com/unjs/consola",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://github.com/yargs/yargs",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://github.com/sindresorhus/meow",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://github.com/sindresorhus/get-stdin",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://github.com/sindresorhus/log-update",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://github.com/sindresorhus/ora",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://github.com/vadimdemedes/ink",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://github.com/listr2/listr2",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://github.com/sindresorhus/conf",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://github.com/sindresorhus/log-symbols",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://github.com/sindresorhus/ansi-escapes",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://github.com/sindresorhus/boxen",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://github.com/sindresorhus/figures",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://github.com/sindresorhus/terminal-image",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://github.com/sindresorhus/string-width",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://github.com/sindresorhus/terminal-link",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://github.com/chjj/blessed",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://github.com/sindresorhus/cli-truncate",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://github.com/SBoudrias/Inquirer.js",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://github.com/cli-table/cli-table3",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://github.com/madbence/node-drawille",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://github.com/sindresorhus/yn",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://github.com/jstrace/chart",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://github.com/visionmedia/node-progress",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://github.com/dominikwilkowski/cfonts",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://github.com/sindresorhus/cli-cursor",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://github.com/shannonmoeller/cli-columns",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://github.com/yeoman/insight",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://github.com/codekirei/node-multispinner",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://github.com/shelljs/shelljs",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://github.com/f/omelette",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://github.com/kentcdodds/cross-env",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://github.com/sindresorhus/sparkly",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://github.com/sindresorhus/sudo-block",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://github.com/teambit/bit",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://github.com/bokub/gradient-string",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://github.com/sindresorhus/terminal-size",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://github.com/drew-y/cliffy",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://github.com/google/zx",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://github.com/oclif/oclif",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://github.com/parcel-bundler/parcel",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://github.com/webpack/webpack",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://github.com/rollup/rollup",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      }
+    ]
+  },
+  {
+    "repo": "socketio/socket.io",
+    "total": 12,
+    "checked": 12,
+    "alive": 10,
+    "dead": 0,
+    "restless": 2,
+    "blocked": 0,
+    "error": 0,
+    "risen": 0,
+    "secs": 5,
+    "rows": [
+      {
+        "url": "https://img.shields.io/npm/dm/socket.io.svg",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://github.com/socketio/socket.io/actions/workflows/ci-socket.io.yml/badge.svg?branch=main",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://img.shields.io/npm/v/socket.io.svg",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://socket.io",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://socket.io/docs/v4/",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://github.com/socketio/socket.io/actions/workflows/ci-socket.io.yml",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://socket.io/docs/v4/troubleshooting-connection-issues/",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://github.com/socketio/socket.io/issues",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://opensource.org/licenses/MIT",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://github.com/socketio/socket.io/discussions/new?category=q-a",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://stackoverflow.com/questions/tagged/socket.io",
+        "status": "restless",
+        "code": 403,
+        "snapshot": "https://web.archive.org/web/20261129162245/https://stackoverflow.com/questions/tagged/socket.io"
+      },
+      {
+        "url": "https://www.npmjs.com/package/socket.io",
+        "status": "restless",
+        "code": 403,
+        "snapshot": "https://web.archive.org/web/20251121205928/https://www.npmjs.com/package/socket.io"
+      }
+    ]
+  },
+  {
+    "repo": "tj/commander.js",
+    "total": 14,
+    "checked": 14,
+    "alive": 11,
+    "dead": 0,
+    "restless": 3,
+    "blocked": 0,
+    "error": 0,
+    "risen": 0,
+    "secs": 3,
+    "rows": [
+      {
+        "url": "https://img.shields.io/npm/dm/commander.svg?style=flat",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://github.com/tj/commander.js/workflows/build/badge.svg",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "http://img.shields.io/npm/v/commander.svg?style=flat",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://npmcharts.com/compare/commander?minimal=true",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://www.npmjs.org/package/commander",
+        "status": "restless",
+        "code": 403,
+        "snapshot": "https://web.archive.org/web/20141205222008/https://www.npmjs.org/package/commander"
+      },
+      {
+        "url": "https://github.com/tj/commander.js/actions?query=workflow%3A%22build%22",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "http://nodejs.org",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://packagephobia.now.sh/result?p=commander",
+        "status": "restless",
+        "code": 429,
+        "snapshot": "https://web.archive.org/web/20200414151130/https://packagephobia.now.sh/result?p=commander"
+      },
+      {
+        "url": "https://packagephobia.now.sh/badge?p=commander",
+        "status": "restless",
+        "code": 429,
+        "snapshot": null
+      },
+      {
+        "url": "https://nodejs.org/en/learn/getting-started/debugging",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://github.com/tj/commander.js/tree/master/examples",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://docs.npmjs.com/cli/v9/commands/npm-run-script",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://github.com/commander-js/extra-typings",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://github.com/tj/commander.js/issues",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      }
+    ]
+  },
+  {
+    "repo": "twbs/bootstrap",
+    "total": 89,
+    "checked": 89,
+    "alive": 82,
+    "dead": 0,
+    "restless": 6,
+    "blocked": 1,
+    "error": 0,
+    "risen": 0,
+    "secs": 13,
+    "rows": [
+      {
+        "url": "https://www.npmjs.com/",
+        "status": "restless",
+        "code": 403,
+        "snapshot": "https://web.archive.org/web/20261122101220/https://www.npmjs.com/"
+      },
+      {
+        "url": "https://yarnpkg.com/",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://github.com/twbs/bootstrap/archive/v6.0.0-alpha.2.zip",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://getcomposer.org/",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://bun.sh/",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://github.com/twbs/bootstrap/tree/v5-dev",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://getbootstrap.com/docs/6.0/getting-started/",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://img.shields.io/github/actions/workflow/status/twbs/bootstrap/js.yml?branch=main&label=JS%20Tests&logo=github",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://www.nuget.org/",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://img.shields.io/npm/v/bootstrap?logo=npm&logoColor=fff",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://www.npmjs.com/package/bootstrap",
+        "status": "restless",
+        "code": 403,
+        "snapshot": "https://web.archive.org/web/20260129081900/https://www.npmjs.com/package/bootstrap"
+      },
+      {
+        "url": "https://img.shields.io/badge/meteor-twbs%3Abootstrap-blue?logo=meteor&logoColor=fff",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://github.com/twbs/bootstrap/actions/workflows/js.yml?query=workflow%3AJS+branch%3Amain",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://atmospherejs.com/twbs/bootstrap",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://rubygems.org/gems/bootstrap",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://img.shields.io/packagist/vpre/twbs/bootstrap?logo=packagist&logoColor=fff",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://packagist.org/packages/twbs/bootstrap",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://img.shields.io/nuget/vpre/bootstrap?logo=nuget&logoColor=fff",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://img.shields.io/gem/v/bootstrap?logo=rubygems&logoColor=fff",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://img.shields.io/coveralls/github/twbs/bootstrap/main?logo=coveralls&logoColor=fff",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://coveralls.io/github/twbs/bootstrap?branch=main",
+        "status": "restless",
+        "code": 403,
+        "snapshot": "https://web.archive.org/web/20260925034420/https://coveralls.io/github/twbs/bootstrap?branch=main"
+      },
+      {
+        "url": "https://img.badgesize.io/twbs/bootstrap/main/dist/css/bootstrap.min.css?compression=brotli&label=CSS%20Brotli%20size",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://img.badgesize.io/twbs/bootstrap/main/dist/css/bootstrap.min.css?compression=gzip&label=CSS%20gzip%20size",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://img.badgesize.io/twbs/bootstrap/main/dist/js/bootstrap.min.js?compression=gzip&label=JS%20gzip%20size",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://img.badgesize.io/twbs/bootstrap/main/dist/js/bootstrap.min.js?compression=brotli&label=JS%20Brotli%20size",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://github.com/twbs/bootstrap/blob/main/dist/css/bootstrap.min.css",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://img.shields.io/ossf-scorecard/github.com/twbs/bootstrap",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://github.com/twbs/bootstrap/blob/main/dist/js/bootstrap.min.js",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://scorecard.dev/viewer/?uri=github.com/twbs/bootstrap",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://img.shields.io/opencollective/backers/bootstrap?logo=opencollective&logoColor=fff",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://img.shields.io/opencollective/sponsors/bootstrap?logo=opencollective&logoColor=fff",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://floating-ui.com/",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://web.dev/articles/source-maps",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://vanilla-calendar.pro/",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://github.com/twbs/bootstrap/blob/main/.github/CONTRIBUTING.md#using-the-issue-tracker",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://astro.build/",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://github.com/twbs/bootstrap/issues/new/choose",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://getbootstrap.com/",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://pagefind.app/",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "http://localhost:9001",
+        "status": "blocked",
+        "error": "Requests to localhost are not allowed"
+      },
+      {
+        "url": "https://docs.astro.build/en/getting-started/",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://getbootstrap.com/docs/versions/",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://github.com/twbs/bootstrap/blob/main/.github/CONTRIBUTING.md",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://github.com/twbs/bootstrap/tree/main/js/tests",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://github.com/mdo/code-guide",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://github.com/mdo",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://editorconfig.org/",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://github.com/twbs/bootstrap/blob/main/.editorconfig",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://x.com/getbootstrap",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://blog.getbootstrap.com/",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://discord.gg/bZUvakRU3M",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://github.com/twbs/bootstrap/releases",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://github.com/orgs/twbs/discussions",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://www.nuget.org/packages/bootstrap/absoluteLatest",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://www.reddit.com/r/bootstrap/",
+        "status": "restless",
+        "code": 403,
+        "snapshot": "https://web.archive.org/web/20260929092011/https://www.reddit.com/r/bootstrap/"
+      },
+      {
+        "url": "https://x.com/mdo",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://stackoverflow.com/questions/tagged/bootstrap-5",
+        "status": "restless",
+        "code": 403,
+        "snapshot": "https://web.archive.org/web/20261121025205/https://stackoverflow.com/questions/tagged/bootstrap-5"
+      },
+      {
+        "url": "https://semver.org/",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://x.com/fat",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://www.netlify.com/",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://opencollective.com/bootstrap#sponsor",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://opencollective.com/bootstrap/sponsor/0/avatar.svg",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://github.com/fat",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://opencollective.com/bootstrap/sponsor/1/avatar.svg",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://opencollective.com/bootstrap/sponsor/2/avatar.svg",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://opencollective.com/bootstrap/sponsor/1/website",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://opencollective.com/bootstrap/sponsor/0/website",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://opencollective.com/bootstrap/sponsor/3/avatar.svg",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://opencollective.com/bootstrap/sponsor/4/avatar.svg",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://opencollective.com/bootstrap/sponsor/3/website",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://opencollective.com/bootstrap/sponsor/2/website",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://opencollective.com/bootstrap/sponsor/5/avatar.svg",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://opencollective.com/bootstrap/sponsor/6/avatar.svg",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://opencollective.com/bootstrap/sponsor/5/website",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://opencollective.com/bootstrap/sponsor/4/website",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://opencollective.com/bootstrap/sponsor/6/website",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://opencollective.com/bootstrap/sponsor/7/avatar.svg",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://opencollective.com/bootstrap/sponsor/8/avatar.svg",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://opencollective.com/bootstrap/sponsor/9/avatar.svg",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://opencollective.com/bootstrap/sponsor/7/website",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://opencollective.com/bootstrap/sponsor/9/website",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://opencollective.com/bootstrap#backer",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://opencollective.com/bootstrap/sponsor/8/website",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://opencollective.com/bootstrap/backers.svg?width=890",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://opencollective.com/bootstrap#backers",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://creativecommons.org/licenses/by/3.0/",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://github.com/twbs/bootstrap/graphs/contributors",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://github.com/twbs/bootstrap/blob/main/LICENSE",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://www.npmjs.com/browse/keyword/bootstrap",
+        "status": "restless",
+        "code": 403,
+        "snapshot": "https://web.archive.org/web/20180129213428/https://www.npmjs.com/browse/keyword/bootstrap"
+      }
+    ]
+  },
+  {
+    "repo": "vinta/awesome-python",
+    "total": 606,
+    "checked": 150,
+    "alive": 150,
+    "dead": 0,
+    "restless": 0,
+    "blocked": 0,
+    "error": 0,
+    "risen": 0,
+    "secs": 25,
+    "rows": [
+      {
+        "url": "https://awesome-python.com/",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://awesome-python.com/sponsorship/?utm_source=github.com&utm_medium=referral&utm_campaign=sponsorship&utm_content=readme",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://pyuibuilder.com/?utm_source=github&utm_medium=sponsorship&utm_campaign=awesome_python",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://ipulseai.com?utm_source=awesome-python&utm_medium=sponsorship&utm_campaign=sponsor&utm_content=readme",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://github.com/vintasoftware/django-ai-plugins",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://github.com/langchain-ai/langchain",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://github.com/wshobson/agents",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://github.com/trailofbits/skills",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://github.com/K-Dense-AI/scientific-agent-skills",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://github.com/getsentry/skills",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://github.com/langchain-ai/langgraph",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://github.com/crewAIInc/crewAI",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://github.com/openai/openai-agents-python",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://github.com/anthropics/claude-agent-sdk-python",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://github.com/pydantic/pydantic-ai",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://github.com/NousResearch/hermes-agent",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://github.com/google/adk-python",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://github.com/PrefectHQ/fastmcp",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://github.com/modelcontextprotocol/python-sdk",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://github.com/pydantic/monty",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://github.com/AstrBotDevs/AstrBot",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://github.com/stanfordnlp/dspy",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://github.com/run-llama/llama_index",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://github.com/567-labs/instructor",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://github.com/mem0ai/mem0",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://github.com/volcengine/OpenViking",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://github.com/semantica-agi/semantica",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://github.com/huggingface/transformers",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://github.com/huggingface/sentence-transformers",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://github.com/ollama/ollama-python",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://github.com/abetlen/llama-cpp-python",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://github.com/ml-explore/mlx-lm",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://github.com/vllm-project/vllm",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://github.com/sgl-project/sglang",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://github.com/deepseek-ai/DeepInfer",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://github.com/huggingface/peft",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://github.com/huggingface/diffusers",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://github.com/huggingface/trl",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://github.com/unslothai/unsloth",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://github.com/axolotl-ai-cloud/axolotl",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://github.com/SYSTRAN/faster-whisper",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://github.com/pndurette/gTTS",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://github.com/openai/whisper",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://github.com/modelscope/FunASR",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://github.com/ChristosChristofidis/awesome-deep-learning",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://github.com/pytorch/pytorch",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://github.com/Lightning-AI/pytorch-lightning",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://github.com/jax-ml/jax",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://github.com/keras-team/keras",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://github.com/Farama-Foundation/Gymnasium",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://github.com/tensorflow/tensorflow",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://github.com/openai/gym",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://github.com/DLR-RM/stable-baselines3",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://github.com/josephmisiti/awesome-machine-learning#python",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://github.com/scikit-learn/scikit-learn",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://github.com/dmlc/xgboost",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://github.com/feature-engine/feature_engine",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://github.com/scikit-learn-contrib/imbalanced-learn",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://github.com/lightgbm-org/LightGBM",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://github.com/catboost/catboost",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://github.com/meta/prophet",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://github.com/Nixtla/statsforecast",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://github.com/sktime/sktime",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://github.com/google-research/timesfm",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://github.com/optuna/optuna",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://github.com/hyperopt/hyperopt",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://github.com/nltk/nltk",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://github.com/mlflow/mlflow",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://github.com/explosion/spaCy",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://github.com/piskvorky/gensim",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://github.com/stanfordnlp/stanza",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://github.com/fxsjy/jieba",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://github.com/vinta/pangu.py",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://github.com/mozillazg/python-pinyin",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://github.com/BYVoid/OpenCC",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://github.com/opencv/opencv-python",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://github.com/voxel51/fiftyone",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://github.com/ultralytics/ultralytics",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://github.com/kornia/kornia",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://github.com/madmaze/pytesseract",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://github.com/tesseract-ocr/tesseract",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://github.com/PaddlePaddle/PaddleOCR",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://github.com/spotify/annoy",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://github.com/JaidedAI/EasyOCR",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://github.com/NicolasHug/Surprise",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://github.com/pallets/flask",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://github.com/django/django",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://github.com/humiaozuzu/awesome-flask",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://github.com/benfred/implicit",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://github.com/wsvincent/awesome-django",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://github.com/bottlepy/bottle",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://github.com/Pylons/pyramid",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://github.com/AnswerDotAI/fasthtml",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://github.com/Kludex/starlette",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://github.com/litestar-org/litestar",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://github.com/tornadoweb/tornado",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://github.com/reflex-dev/reflex",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://github.com/encode/django-rest-framework",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://github.com/vitalik/django-ninja",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://github.com/wemake-services/django-modern-rest",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://github.com/strawberry-graphql/strawberry-django",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://github.com/python-restx/flask-restx",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://github.com/marshmallow-code/flask-smorest",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://github.com/apiflask/apiflask",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://github.com/fastapi/fastapi",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://github.com/spec-first/connexion",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://github.com/strawberry-graphql/strawberry",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://github.com/grpc/grpc",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://github.com/Kludex/uvicorn",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://github.com/emmett-framework/granian",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://github.com/pgjones/hypercorn",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://github.com/benoitc/gunicorn",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://docs.python.org/3/library/asyncio.html",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://github.com/Pylons/waitress",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://github.com/python-websockets/websockets",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://github.com/crossbario/autobahn-python",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://github.com/django/channels",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://github.com/aiortc/aiortc",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://github.com/miguelgrinberg/Flask-SocketIO",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://github.com/pallets/jinja",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://github.com/sqlalchemy/mako",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://github.com/evansd/whitenoise",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://github.com/jschneier/django-storages",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://github.com/django-compressor/django-compressor",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://github.com/oauthlib/oauthlib",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://github.com/authlib/authlib",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://github.com/pennersr/django-allauth",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://github.com/django-oauth/django-oauth-toolkit",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://github.com/jpadilla/pyjwt",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://github.com/django-guardian/django-guardian",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://github.com/dfunckt/django-rules",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://github.com/unfoldadmin/django-unfold",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://github.com/pallets-eco/flask-admin",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://github.com/smithyhq/sqladmin",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://github.com/sehmaschine/django-grappelli",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://github.com/wagtail/wagtail",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://github.com/odoo/odoo",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://github.com/getpelican/pelican",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://github.com/django-cms/django-cms",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://github.com/getnikola/nikola",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://github.com/psf/requests",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://github.com/encode/httpx",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://github.com/aio-libs/aiohttp",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://github.com/urllib3/urllib3",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://github.com/pydantic/httpx2",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://github.com/scrapy/scrapy",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://github.com/aio-libs/yarl",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://github.com/browser-use/browser-use",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://github.com/browserbase/stagehand",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://github.com/unclecode/crawl4ai",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      }
+    ]
+  }
+]

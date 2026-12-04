@@ -1,0 +1,4109 @@
+[
+  {
+    "repo": "AntonOsika/gpt-engineer",
+    "total": 25,
+    "checked": 25,
+    "alive": 23,
+    "dead": 1,
+    "restless": 1,
+    "blocked": 0,
+    "error": 0,
+    "risen": 1,
+    "secs": 4,
+    "rows": [
+      {
+        "url": "https://discord.gg/8tcDQ89Ej2",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://dcbadge.vercel.app/api/server/8tcDQ89Ej2?style=flat",
+        "status": "dead",
+        "code": 404,
+        "snapshot": "https://web.archive.org/web/20231101154555/https://dcbadge.vercel.app/api/server/8tcDQ89Ej2?style=flat"
+      },
+      {
+        "url": "https://img.shields.io/github/license/gpt-engineer-org/gpt-engineer",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://github.com/gpt-engineer-org/gpt-engineer",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://img.shields.io/github/stars/gpt-engineer-org/gpt-engineer?style=social",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://img.shields.io/github/issues/gpt-engineer-org/gpt-engineer",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://img.shields.io/twitter/follow/antonosika?style=social",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://github.com/gpt-engineer-org/gpt-engineer/blob/main/LICENSE",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://img.shields.io/github/v/release/gpt-engineer-org/gpt-engineer",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://pypi.org/project/gpt-engineer/0.2.6/",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://github.com/gpt-engineer-org/gpt-engineer/issues",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://twitter.com/antonosika",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://github.com/codespaces/badge.svg",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://gpt-engineer.readthedocs.io/en/latest/open_models.html",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://github.com/gpt-engineer-org/gpt-engineer/codespaces",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://www.loom.com/share/206805143fbb4302b5455a5329eaab17?sid=f689608f-8e49-44f7-b55f-4c81e9dc93e6",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://github.com/hendrycks/apps",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://github.com/google-research/google-research/tree/master/mbpp",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://github.com/gpt-engineer-org/gpte-bench-template",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://docs.google.com/document/d/1qmOj2DvdPc6syIAm8iISZFpfik26BYw7ZziD5c-9G0E/edit?usp=sharing",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://github.com/gpt-engineer-org/gpt-engineer/blob/main/TERMS_OF_USE.md",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://github.com/gpt-engineer-org/gpt-engineer/blob/main/GOVERNANCE.md",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://github.com/gpt-engineer-org/gpt-engineer/blob/main/ROADMAP.md",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://gptengineer.app/",
+        "status": "restless",
+        "code": 403,
+        "snapshot": "https://web.archive.org/web/20260624201303/https://gptengineer.app/"
+      },
+      {
+        "url": "https://github.com/gpt-engineer-org/gpt-engineer/assets/4467025/40d0a9a8-82d0-4432-9376-136df0d57c99",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      }
+    ]
+  },
+  {
+    "repo": "DopplerHQ/awesome-interview-questions",
+    "total": 352,
+    "checked": 150,
+    "alive": 100,
+    "dead": 21,
+    "restless": 29,
+    "blocked": 0,
+    "error": 0,
+    "risen": 20,
+    "secs": 65,
+    "rows": [
+      {
+        "url": "https://cdn.rawgit.com/sindresorhus/awesome/d7305f38d29fed78fa85652e3a63e154dd8e8829/media/badge.svg",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "http://www.toptal.com/android/interview-questions",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://adevait.com/android/interview-questions",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://github.com/sindresorhus/awesome",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://www.quora.com/What-are-good-job-interview-questions-for-an-Android-developer",
+        "status": "restless",
+        "code": 403,
+        "snapshot": null
+      },
+      {
+        "url": "https://github.com/derekargueta/Android-Interview-Questions",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "http://www.tutorialspoint.com/android/android_interview_questions.htm",
+        "status": "restless",
+        "code": 403,
+        "snapshot": "https://web.archive.org/web/20251217214047/http://www.tutorialspoint.com/android/android_interview_questions.htm"
+      },
+      {
+        "url": "https://github.com/mindash/android-structured-interview",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "http://www.careerride.com/android-interview-questions.aspx",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://github.com/anitaa1990/Android-Cheat-sheet",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://www.interviewbit.com/android-interview-questions/",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://medium.com/@neteinstein/not-another-android-interviews-article-the-questions-3dedafa30bec",
+        "status": "restless",
+        "code": 403,
+        "snapshot": null
+      },
+      {
+        "url": "http://www.toptal.com/angular-js/interview-questions",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://www.andreasschrade.com/2017/02/23/android-interview-questions/",
+        "status": "dead",
+        "code": 404,
+        "snapshot": "https://web.archive.org/web/20210412130114/https://www.andreasschrade.com/2017/02/23/android-interview-questions/"
+      },
+      {
+        "url": "https://github.com/mohsenoid/Android-Interview-Questions",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "http://www.web-technology-experts-notes.in/2014/11/angularjs-interview-questions-and-answers-for-experienced.html",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://github.com/gdi2290/ngExam",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "http://www.tutorialspoint.com/angularjs/angularjs_interview_questions.htm",
+        "status": "restless",
+        "code": 403,
+        "snapshot": "https://web.archive.org/web/20251217214056/http://www.tutorialspoint.com/angularjs/angularjs_interview_questions.htm"
+      },
+      {
+        "url": "https://www.techbeamers.com/latest-angularjs-interview-questions-answers/",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "http://www.codeproject.com/Articles/891718/AngularJS-Interview-Questions-and-Answers",
+        "status": "restless",
+        "code": 403,
+        "snapshot": "https://web.archive.org/web/20260617202136/http://www.codeproject.com/Articles/891718/AngularJS-Interview-Questions-and-Answers"
+      },
+      {
+        "url": "http://career.guru99.com/top-25-angular-js-interview-questions/",
+        "status": "restless",
+        "code": 403,
+        "snapshot": "https://web.archive.org/web/20171009174927/http://career.guru99.com/top-25-angular-js-interview-questions/"
+      },
+      {
+        "url": "https://www.codementor.io/angularjs/tutorial/angularjs-interview-questions-sample-answers",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://www.interviewbit.com/angular-interview-questions/",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://github.com/Yonet/Angular-Interview-Questions",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://github.com/sudheerj/angular-interview-questions",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://hackr.io/blog/angular-interview-questions",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "http://www.toptal.com/backbone-js/interview-questions",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "http://www.web-technology-experts-notes.in/2015/01/backbone-js-interview-questions-and-answers.html",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "http://www.sanfoundry.com/cplusplus-interview-questions-answers/",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "http://career.guru99.com/top-25-backbone-js-interview-questions/",
+        "status": "restless",
+        "code": 403,
+        "snapshot": "https://web.archive.org/web/20250823202204/http://career.guru99.com/top-25-backbone-js-interview-questions/"
+      },
+      {
+        "url": "http://www.toptal.com/c-plus-plus/interview-questions",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "http://www.geekinterview.com/Interview-Questions/Languages/C-Plus-Plus",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "http://www.geeksforgeeks.org/c-plus-plus/",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "http://www.careerride.com/C++-Interview-questions-Answer.aspx",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://github.com/haoel/leetcode",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "http://www.indiabix.com/cpp-programming/questions-and-answers/",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "http://www.tutorialspoint.com/cprogramming/cprogramming_interview_questions.htm",
+        "status": "restless",
+        "code": 403,
+        "snapshot": "https://web.archive.org/web/20251217214059/http://www.tutorialspoint.com/cprogramming/cprogramming_interview_questions.htm"
+      },
+      {
+        "url": "http://www.cquestions.com/2010/10/c-interview-questions-and-answers.html",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://www.toptal.com/c/interview-questions",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "http://www.indiabix.com/technical/c/",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "http://www.toptal.com/c-sharp/interview-questions",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://www.interviewbit.com/c-interview-questions/",
+        "status": "dead",
+        "code": 404,
+        "snapshot": "https://web.archive.org/web/20260717230804/https://www.interviewbit.com/c-interview-questions/"
+      },
+      {
+        "url": "http://www.dotnetfunda.com/interviews/cat/6/csharp",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://www.techbeamers.com/csharp-coding-interview-questions-developers/",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "http://career.guru99.com/top-50-c-sharp-interview-questions-answers/",
+        "status": "restless",
+        "code": 403,
+        "snapshot": "https://web.archive.org/web/20240422230101/http://career.guru99.com/top-50-c-sharp-interview-questions-answers/"
+      },
+      {
+        "url": "https://www.techbeamers.com/csharp-oops-interview-questions-answers/",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://www.interviewbit.com/c-sharp-interview-questions/",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "http://www.careerride.com/ASPNet-Questions.aspx",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://www.onlineinterviewquestions.com/angular2-interview-questions/",
+        "status": "dead",
+        "error": "Timed out",
+        "snapshot": "https://web.archive.org/web/20250812020041/https://www.onlineinterviewquestions.com/angular2-interview-questions/"
+      },
+      {
+        "url": "https://www.talkingdotnet.com/asp-net-core-interview-questions/",
+        "status": "dead",
+        "code": 404,
+        "snapshot": "https://web.archive.org/web/20260316032039/https://www.talkingdotnet.com/asp-net-core-interview-questions/"
+      },
+      {
+        "url": "http://www.indiabix.com/technical/dotnet/",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "http://www.dotnetcurry.com/dotnetinterview/70/dotnet-interview-questions-answers-beginners",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "http://www.learningclojure.com/2014/05/fizz-buzz-interview-question.html",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "http://www.hanselman.com/blog/WhatGreatNETDevelopersOughtToKnowMoreNETInterviewQuestions.aspx",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "http://ita2zguide.blogspot.com.by/p/cc.html",
+        "status": "alive",
+        "code": 204,
+        "snapshot": null
+      },
+      {
+        "url": "https://github.com/dpetrovics/coding-exercises",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "http://geeksquiz.com/commonly-asked-c-programming-interview-questions-set-2/",
+        "status": "dead",
+        "error": "Timed out",
+        "snapshot": "https://web.archive.org/web/20160610191039/http://geeksquiz.com/commonly-asked-c-programming-interview-questions-set-2/"
+      },
+      {
+        "url": "https://www.reddit.com/r/Clojure/comments/34qhha/clojure_coding_job_interview_experience/",
+        "status": "restless",
+        "code": 403,
+        "snapshot": "https://web.archive.org/web/20240901141509/https://www.reddit.com/r/Clojure/comments/34qhha/clojure_coding_job_interview_experience/"
+      },
+      {
+        "url": "https://github.com/DerekCuevas/interview-cake-clj",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "http://www.careerride.com/Interview-Questions-CSS.aspx",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "http://www.techrepublic.com/blog/software-engineer/css-interview-questions-and-answers/",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://css-tricks.com/interview-questions-css/",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "http://career.guru99.com/top-50-csscascading-style-sheet-interview-questions/",
+        "status": "restless",
+        "code": 403,
+        "snapshot": "https://web.archive.org/web/20250822065901/http://career.guru99.com/top-50-csscascading-style-sheet-interview-questions/"
+      },
+      {
+        "url": "https://ratedr05.wordpress.com/2017/09/22/cucumber-interview-questions/",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://frontendinterviewhandbook.com/css-questions/",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "http://watir.com/simple-cucumber-watir-page-object-pattern-framework/",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "http://geeksquiz.com/commonly-asked-c-programming-interview-questions-set-1/",
+        "status": "dead",
+        "error": "Timed out",
+        "snapshot": "https://web.archive.org/web/20160610191034/http://geeksquiz.com/commonly-asked-c-programming-interview-questions-set-1/"
+      },
+      {
+        "url": "http://www.ilian.io/django-interview-questions/",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://mindmajix.com/docker-interview-questions",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "http://career.guru99.com/top-16-django-interview-questions/",
+        "status": "restless",
+        "code": 403,
+        "snapshot": "https://web.archive.org/web/20251228125914/http://career.guru99.com/top-16-django-interview-questions/"
+      },
+      {
+        "url": "https://www.edureka.co/blog/interview-questions/docker-interview-questions/",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "http://insights.dice.com/2014/04/30/interview-questions-pythondjango-developers/",
+        "status": "dead",
+        "code": 410,
+        "snapshot": "https://web.archive.org/web/20221109090634/http://insights.dice.com/2014/04/30/interview-questions-pythondjango-developers/"
+      },
+      {
+        "url": "https://www.fullstack.cafe/blog/docker-interview-questions-and-answers",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://www.wisdomjobs.com/e-university/docker-software-interview-questions.html",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://www.interviewbit.com/docker-interview-questions/",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://logit.io/blog/post/the-top-50-elk-stack-and-elasticsearch-interview-questions",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "http://stackoverflow.com/questions/365489/questions-every-good-net-developer-should-be-able-to-answer",
+        "status": "restless",
+        "code": 403,
+        "snapshot": "https://web.archive.org/web/20260311082415/http://stackoverflow.com/questions/365489/questions-every-good-net-developer-should-be-able-to-answer"
+      },
+      {
+        "url": "https://intellipaat.com/interview-question/docker-interview-questions/",
+        "status": "dead",
+        "code": 404,
+        "snapshot": "https://web.archive.org/web/20240901140752/https://intellipaat.com/interview-question/docker-interview-questions/"
+      },
+      {
+        "url": "http://www.toptal.com/emberjs/interview-questions",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "http://career.guru99.com/top-25-ember-js-interview-questions/",
+        "status": "restless",
+        "code": 403,
+        "snapshot": "https://web.archive.org/web/20250829043352/http://career.guru99.com/top-25-ember-js-interview-questions/"
+      },
+      {
+        "url": "https://www.wissenhive.com/blogs/top-50-docker-interview-questions-and-answers",
+        "status": "dead",
+        "code": 404,
+        "snapshot": "https://web.archive.org/web/20260510234648/https://www.wissenhive.com/blogs/top-50-docker-interview-questions-and-answers"
+      },
+      {
+        "url": "http://career.guru99.com/top-22-erlang-interview-questions/",
+        "status": "restless",
+        "code": 403,
+        "snapshot": "https://web.archive.org/web/20260808221748/http://career.guru99.com/top-22-erlang-interview-questions/"
+      },
+      {
+        "url": "https://www.fullstack.cafe/blog/5-graphql-interview-questions-you-should-know",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://github.com/mrekucci/epi",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "http://career.guru99.com/top-20-go-programming-interview-questions/",
+        "status": "restless",
+        "code": 403,
+        "snapshot": "https://web.archive.org/web/20250824144652/http://career.guru99.com/top-20-go-programming-interview-questions/"
+      },
+      {
+        "url": "https://github.com/efischer19/golang_ctci",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://www.howtographql.com/advanced/5-common-questions/",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "http://www.toptal.com/html5/interview-questions",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "http://www.codeproject.com/Articles/702051/important-HTML-Interview-questions-with-answe",
+        "status": "restless",
+        "code": 403,
+        "snapshot": "https://web.archive.org/web/20250825181525/http://www.codeproject.com/Articles/702051/important-HTML-Interview-questions-with-answe"
+      },
+      {
+        "url": "http://www.sitepoint.com/10-typical-html-interview-exercises/",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "http://career.guru99.com/top-50-html-interview-questions/",
+        "status": "restless",
+        "code": 403,
+        "snapshot": "https://web.archive.org/web/20250823131954/http://career.guru99.com/top-50-html-interview-questions/"
+      },
+      {
+        "url": "https://www.techgeekbuzz.com/top-docker-interview-questions/",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "http://www.careerride.com/Interview-Questions-HTML.aspx",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://www.techbeamers.com/latest-html-interview-questions/",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://frontendinterviewhandbook.com/html-questions/",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://www.toptal.com/ionic/interview-questions",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "http://www.javatpoint.com/html-interview-questions",
+        "status": "dead",
+        "error": "Domain does not resolve",
+        "snapshot": "https://web.archive.org/web/20241223015625/http://www.javatpoint.com/html-interview-questions"
+      },
+      {
+        "url": "http://www.codeandyou.com/p/ionic-interview-questions.html",
+        "status": "restless",
+        "code": 403,
+        "snapshot": "https://web.archive.org/web/20210516220044/http://www.codeandyou.com/p/ionic-interview-questions.html"
+      },
+      {
+        "url": "https://www.interviewbit.com/html-interview-questions/",
+        "status": "dead",
+        "code": 404,
+        "snapshot": "https://web.archive.org/web/20260811054905/https://www.interviewbit.com/html-interview-questions/"
+      },
+      {
+        "url": "http://www.toptal.com/ios/interview-questions",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://adevait.com/ios/interview-questions",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://www.javatpoint.com/ionic-interview-questions",
+        "status": "dead",
+        "error": "Domain does not resolve",
+        "snapshot": "https://web.archive.org/web/20241004171501/https://www.javatpoint.com/ionic-interview-questions"
+      },
+      {
+        "url": "https://www.maheshbhusanoor.com/article/ionic-interview-questions-answers.html",
+        "status": "dead",
+        "error": "Domain does not resolve",
+        "snapshot": "https://web.archive.org/web/20241105020954/https://www.maheshbhusanoor.com/article/ionic-interview-questions-answers.html"
+      },
+      {
+        "url": "https://www.codementor.io/ios/tutorial/ios-interview-tips-questions-answers-objective-c",
+        "status": "dead",
+        "code": 404,
+        "snapshot": "https://web.archive.org/web/20260813144555/https://www.codementor.io/ios/tutorial/ios-interview-tips-questions-answers-objective-c"
+      },
+      {
+        "url": "http://www.raywenderlich.com/53962/ios-interview-questions",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://blackpixel.com/writing/2013/04/interview-questions-for-ios-and-mac-developers-1.html",
+        "status": "dead",
+        "code": 404,
+        "snapshot": "https://web.archive.org/web/20221121091827/https://blackpixel.com/writing/2013/04/interview-questions-for-ios-and-mac-developers-1.html"
+      },
+      {
+        "url": "http://www.geekinterview.com/Interview-Questions/iOS",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://github.com/CameronBanga/iOS-Developer-and-Designer-Interview-Questions",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://medium.com/ios-os-x-development/ios-interview-questions-13840247a57a",
+        "status": "restless",
+        "code": 403,
+        "snapshot": "https://web.archive.org/web/20170713205612/https://medium.com/ios-os-x-development/ios-interview-questions-13840247a57a"
+      },
+      {
+        "url": "https://medium.com/ios-os-x-development/50-ios-interview-questions-and-answers-part-2-45f952230b9f",
+        "status": "restless",
+        "code": 403,
+        "snapshot": "https://web.archive.org/web/20180512134827/https://medium.com/ios-os-x-development/50-ios-interview-questions-and-answers-part-2-45f952230b9f"
+      },
+      {
+        "url": "https://www.upwork.com/i/interview-questions/ios/",
+        "status": "restless",
+        "code": 403,
+        "snapshot": "https://web.archive.org/web/20200414191513/https://www.upwork.com/i/interview-questions/ios/"
+      },
+      {
+        "url": "https://github.com/9magnets/iOS-Developer-and-Designer-Interview-Questions#tech",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://medium.com/@duruldalkanat/50-ios-interview-questions-and-answers-part-4-6f26b26341a",
+        "status": "restless",
+        "code": 403,
+        "snapshot": "https://web.archive.org/web/20200414192422/https://medium.com/@duruldalkanat/50-ios-interview-questions-and-answers-part-4-6f26b26341a"
+      },
+      {
+        "url": "http://www.thecrazyprogrammer.com/2015/11/ios-interview-questions-and-answers.html",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://medium.com/@duruldalkanat/50-ios-interview-questions-and-answers-part-5-de6241374a8f",
+        "status": "restless",
+        "code": 403,
+        "snapshot": "https://web.archive.org/web/20200414192416/https://medium.com/@duruldalkanat/50-ios-interview-questions-and-answers-part-5-de6241374a8f"
+      },
+      {
+        "url": "http://ichuiphonedev.blogspot.com/2014/05/iphone-latest-interview-questions-and.html",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://medium.com/flawless-app-stories/static-vs-dynamic-dispatch-in-swift-a-decisive-choice-cece1e872d",
+        "status": "restless",
+        "code": 403,
+        "snapshot": "https://web.archive.org/web/20201107102905/https://medium.com/flawless-app-stories/static-vs-dynamic-dispatch-in-swift-a-decisive-choice-cece1e872d"
+      },
+      {
+        "url": "https://github.com/Babylonpartners/ios-playbook/blob/master/Interview/questions.md",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://github.com/mindash/iOS-structured-interview",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "http://www.javacodegeeks.com/2014/04/java-interview-questions-and-answers.html",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://onurdesk.com/category/interview/interview-program-java/",
+        "status": "dead",
+        "code": 404,
+        "snapshot": "https://web.archive.org/web/20260414121753/https://onurdesk.com/category/interview/interview-program-java/"
+      },
+      {
+        "url": "https://www.codementor.io/java/tutorial/java-interview-sample-questions-answers",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "http://www.toptal.com/java/interview-questions",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://adevait.com/java/interview-questions",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://github.com/svozniuk/java-interviews",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://github.com/donbeave/interview",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://www.janbasktraining.com/blog/core-java-interview-questions-answers/",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://medium.com/ios-os-x-development/50-ios-interview-questions-and-answers-part-3-3fad146b6c3d",
+        "status": "restless",
+        "code": 403,
+        "snapshot": "https://web.archive.org/web/20170713205619/https://medium.com/ios-os-x-development/50-ios-interview-questions-and-answers-part-3-3fad146b6c3d"
+      },
+      {
+        "url": "https://blog.udemy.com/java-interview-questions/",
+        "status": "restless",
+        "code": 403,
+        "snapshot": "https://web.archive.org/web/20250824205911/https://blog.udemy.com/java-interview-questions/"
+      },
+      {
+        "url": "https://m.smartcloud.io/ios-interview-questions-for-senior-developers-in-2017-a94cc81c8205",
+        "status": "dead",
+        "error": "Timed out",
+        "snapshot": null
+      },
+      {
+        "url": "http://javahungry.blogspot.com/2013/06/top-25-most-frequently-asked-core-java.html",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://www.edureka.co/blog/interview-questions/spring-interview-questions/",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "http://java67.blogspot.sg/2015/03/top-40-core-java-interview-questions-answers-telephonic-round.html",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "http://java67.blogspot.com.by/2012/09/top-10-tricky-java-interview-questions-answers.html",
+        "status": "alive",
+        "code": 204,
+        "snapshot": null
+      },
+      {
+        "url": "https://www.journaldev.com/2696/spring-interview-questions-and-answers",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://www.interviewcake.com/java-interview-questions",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://www.interviewbit.com/java-interview-questions/",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://fdk.codes/some-java-interview-questions/",
+        "status": "dead",
+        "error": "Domain does not resolve",
+        "snapshot": "https://web.archive.org/web/20250426040615/https://fdk.codes/some-java-interview-questions/"
+      },
+      {
+        "url": "http://www.javatpoint.com/corejava-interview-questions",
+        "status": "dead",
+        "error": "Domain does not resolve",
+        "snapshot": "https://web.archive.org/web/20250206160416/http://www.javatpoint.com/corejava-interview-questions"
+      },
+      {
+        "url": "https://adevait.com/javascript-developers/interview-questions",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://www.codementor.io/javascript/tutorial/21-essential-javascript-tech-interview-practice-questions-answers",
+        "status": "dead",
+        "code": 404,
+        "snapshot": "https://web.archive.org/web/20250122220339/https://www.codementor.io/javascript/tutorial/21-essential-javascript-tech-interview-practice-questions-answers"
+      },
+      {
+        "url": "https://github.com/ignacio-chiazzo/Algorithms-Leetcode-Javascript",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://medium.com/javascript-scene/10-interview-questions-every-javascript-developer-should-know-6fa6bdf5ad95",
+        "status": "restless",
+        "code": 403,
+        "snapshot": "https://web.archive.org/web/20260318155335/https://medium.com/javascript-scene/10-interview-questions-every-javascript-developer-should-know-6fa6bdf5ad95"
+      },
+      {
+        "url": "http://www.toptal.com/javascript/interview-questions",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://www.techbeamers.com/java-interview-questions/",
+        "status": "dead",
+        "code": 404,
+        "snapshot": "https://web.archive.org/web/20251008195156/https://www.techbeamers.com/java-interview-questions/"
+      },
+      {
+        "url": "http://www.sitepoint.com/5-javascript-interview-exercises/",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "http://www.sitepoint.com/5-typical-javascript-interview-exercises/",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://github.com/nishant8BITS/123-Essential-JavaScript-Interview-Question",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "http://www.tutorialspoint.com/javascript/javascript_interview_questions.htm",
+        "status": "restless",
+        "code": 403,
+        "snapshot": "https://web.archive.org/web/20251214080952/http://www.tutorialspoint.com/javascript/javascript_interview_questions.htm"
+      },
+      {
+        "url": "http://www.techrepublic.com/blog/software-engineer/javascript-interview-questions-and-answers/",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      }
+    ]
+  },
+  {
+    "repo": "FlowiseAI/Flowise",
+    "total": 40,
+    "checked": 40,
+    "alive": 38,
+    "dead": 0,
+    "restless": 0,
+    "blocked": 2,
+    "error": 0,
+    "risen": 0,
+    "secs": 6,
+    "rows": [
+      {
+        "url": "https://img.shields.io/twitter/follow/FlowiseAI?style=social",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://img.shields.io/discord/1087698854775881778?label=Discord&logo=discord",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://img.shields.io/github/release/FlowiseAI/Flowise",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://discord.gg/jbaHfsRVBW",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://twitter.com/FlowiseAI",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://star-history.com/#FlowiseAI/Flowise",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://img.shields.io/github/forks/FlowiseAI/Flowise?style=social",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://img.shields.io/github/stars/FlowiseAI/Flowise?style=social",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://github.com/FlowiseAI/Flowise/fork",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "http://localhost:3000",
+        "status": "blocked",
+        "error": "Requests to localhost are not allowed"
+      },
+      {
+        "url": "https://nodejs.org/en/download",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://pnpm.io/installation",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "http://localhost:8080",
+        "status": "blocked",
+        "error": "Requests to localhost are not allowed"
+      },
+      {
+        "url": "https://docs.flowiseai.com/",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://github.com/FlowiseAI/Flowise/releases",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://docs.flowiseai.com/configuration/deployment",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://docs.flowiseai.com/configuration/deployment/aws",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://docs.flowiseai.com/configuration/deployment/digital-ocean",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://github.com/FlowiseAI/Flowise/blob/main/CONTRIBUTING.md#-env-variables",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://docs.flowiseai.com/configuration/deployment/gcp",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://docs.flowiseai.com/configuration/deployment/azure",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://railway.app/button.svg",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://docs.flowiseai.com/configuration/deployment/railway",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://northflank.com/stacks/deploy-flowiseai",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://railway.app/template/pn4G8S?referralCode=WVNPD9",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://assets.northflank.com/deploy_to_northflank_smm_36700fb050.svg",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://docs.flowiseai.com/configuration/deployment/render",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://render.com/images/deploy-to-render-button.svg",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://docs.flowiseai.com/configuration/deployment/hugging-face",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://elest.io/images/logos/deploy-to-elestio-btn.png",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://elest.io/open-source/flowiseai",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://d16t0pc4846x52.cloudfront.net/deploy.png",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://sealos.io/Deploy-on-Sealos.svg",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://flowiseai.com/",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://computenest.console.aliyun.com/service/instance/create/default?type=user&ServiceName=Flowise社区版",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://repocloud.io/details/?app_id=29",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://github.com/FlowiseAI/Flowise/discussions",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://star-history.com/#FlowiseAI/Flowise&Date",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://template.sealos.io/deploy?templateName=flowise",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://api.star-history.com/svg?repos=FlowiseAI/Flowise&type=Timeline",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      }
+    ]
+  },
+  {
+    "repo": "angular/angular.js",
+    "total": 16,
+    "checked": 16,
+    "alive": 12,
+    "dead": 3,
+    "restless": 1,
+    "blocked": 0,
+    "error": 0,
+    "risen": 3,
+    "secs": 0,
+    "rows": [
+      {
+        "url": "https://circleci.com/gh/angular/workflows/angular.js/tree/master",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://angular.io",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://circleci.com/gh/angular/angular.js/tree/master.svg?style=shield",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://docs.angularjs.org/misc/version-support-status",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://goo.gle/angularjs-end-of-life",
+        "status": "restless",
+        "code": 403,
+        "snapshot": null
+      },
+      {
+        "url": "https://docs.angularjs.org/tutorial",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://docs.angularjs.org/guide",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://dashboard.angularjs.org",
+        "status": "dead",
+        "error": "Domain does not resolve",
+        "snapshot": "https://web.archive.org/web/20170703234250/https://dashboard.angularjs.org"
+      },
+      {
+        "url": "https://docs.angularjs.org/api",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://angularjs.org",
+        "status": "dead",
+        "code": 404,
+        "snapshot": "https://web.archive.org/web/20261028044709/https://angularjs.org"
+      },
+      {
+        "url": "https://github.com/angular/angular.js/blob/master/CONTRIBUTING.md",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://github.com/angular/angular.js/blob/master/DEVELOPERS.md",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://github.com/igrigorik/ga-beacon",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://docs.angularjs.org",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://ga-beacon.appspot.com/UA-8594346-11/angular.js/README.md?pixel",
+        "status": "dead",
+        "code": 503,
+        "snapshot": "https://web.archive.org/web/20210723101118/https://ga-beacon.appspot.com/UA-8594346-11/angular.js/README.md?pixel"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Model%E2%80%93view%E2%80%93controller",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      }
+    ]
+  },
+  {
+    "repo": "atom/atom",
+    "total": 21,
+    "checked": 21,
+    "alive": 20,
+    "dead": 1,
+    "restless": 0,
+    "blocked": 0,
+    "error": 0,
+    "risen": 0,
+    "secs": 3,
+    "rows": [
+      {
+        "url": "https://user-images.githubusercontent.com/378023/49132477-f4b77680-f31f-11e8-8357-ac6491761c6c.png",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://github.blog/2022-06-08-sunsetting-atom/",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://dev.azure.com/github/Atom/_apis/build/status/Atom%20Production%20Branches?branchName=master",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://user-images.githubusercontent.com/378023/49132478-f4b77680-f31f-11e8-9e10-e8454d8d9b7e.png",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://atom.io",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://github.com/electron/electron",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://twitter.com/atomeditor",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://flight-manual.atom.io",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://atom.io/docs/api",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://git-scm.com",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://github.com/atom/atom/discussions",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://github.com/atom/flight-manual.atom.io",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://chocolatey.org",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://flight-manual.atom.io/getting-started/sections/installing-atom/#platform-linux",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://flight-manual.atom.io/hacking-atom/sections/hacking-on-atom-core/#platform-linux",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://flight-manual.atom.io/hacking-atom/sections/hacking-on-atom-core/#platform-mac",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://flight-manual.atom.io/hacking-atom/sections/hacking-on-atom-core/#platform-windows",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://dev.azure.com/github/Atom/_build/latest?definitionId=32&branchName=master",
+        "status": "dead",
+        "code": 404,
+        "snapshot": null
+      },
+      {
+        "url": "https://github.com/logos",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://github.com/atom/atom/blob/master/LICENSE.md",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://github.com/atom/atom/releases/latest",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      }
+    ]
+  },
+  {
+    "repo": "base/node",
+    "total": 17,
+    "checked": 17,
+    "alive": 16,
+    "dead": 1,
+    "restless": 0,
+    "blocked": 0,
+    "error": 0,
+    "risen": 1,
+    "secs": 4,
+    "rows": [
+      {
+        "url": "https://base.org",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://docs.optimism.io/",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://img.shields.io/website-up-down-green-red/https/base.org.svg",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://img.shields.io/badge/docs-up-green",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://docs.base.org/",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://github.com/base/base",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://img.shields.io/twitter/follow/Base?style=social",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://x.com/Base",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://base.org/discord",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://img.shields.io/discord/1067165013397213286?label=discord",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://github.com/base/base/releases",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://img.shields.io/badge/Farcaster_Base-3d8fcc",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://base.org/stats",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://discord.gg/buildonbase",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://farcaster.xyz/base",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://docs.base.org/chain/run-a-base-node#snapshots",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://basechaindata.vercel.app",
+        "status": "dead",
+        "code": 404,
+        "snapshot": "https://web.archive.org/web/20260511094428/https://basechaindata.vercel.app"
+      }
+    ]
+  },
+  {
+    "repo": "daytonaio/daytona",
+    "total": 40,
+    "checked": 40,
+    "alive": 38,
+    "dead": 1,
+    "restless": 1,
+    "blocked": 0,
+    "error": 0,
+    "risen": 0,
+    "secs": 7,
+    "rows": [
+      {
+        "url": "https://www.daytona.io/docs/sandboxes/",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://www.daytona.io/docs/tools/api/#daytona/",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://www.daytona.io/docs/#3-install-the-sdk",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://www.daytona.io/docs/tools/cli/",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://www.daytona.io/docs/organizations/",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://github.com/daytona",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://www.daytona.io/docs/snapshots/",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://github.com/daytonaio/daytona/blob/v0.190.0/LICENSE",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://www.daytona.io/docs/process-code-execution/",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://www.daytona.io/docs/api-keys/",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://www.daytona.io/docs/getting-started#dashboard",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://www.daytona.io/docs/webhooks/",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://www.daytona.io/docs/configuration/",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://www.daytona.io/docs/network-limits/",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://www.daytona.io/docs/limits/",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://www.daytona.io/docs/file-system-operations/",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://www.daytona.io/docs/web-terminal/",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://www.daytona.io/docs/declarative-builder/",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://www.daytona.io/docs/language-server-protocol/",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://www.daytona.io/docs/ssh-access/",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://www.daytona.io/docs/volumes/",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://www.daytona.io/docs/billing/",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://www.daytona.io/docs/computer-use/",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://www.daytona.io/docs/vnc-access/",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://www.daytona.io/docs/audit-logs/",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://www.daytona.io/docs/regions/",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://www.daytona.io/docs/mcp/",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://www.daytona.io/docs/vpn-connections/",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://www.daytona.io/docs/git-operations/",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://www.daytona.io/docs/preview/",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://www.daytona.io/docs/guides/",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://www.daytona.io/docs/pty/",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://www.daytona.io/docs/custom-preview-proxy/",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://www.daytona.io/docs/log-streaming/",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://www.daytona.io/docs/playground/",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://www.daytona.io/docs/architecture/",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://app.daytona.io/dashboard/keys",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://app.daytona.io",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://www.daytona.io/docs/security-exhibit/",
+        "status": "restless",
+        "code": 200,
+        "error": "Redirects to the homepage of another site",
+        "snapshot": null
+      },
+      {
+        "url": "https://www.daytona.io/docs/experimental/otel-collection/",
+        "status": "dead",
+        "code": 404,
+        "snapshot": null
+      }
+    ]
+  },
+  {
+    "repo": "gsd-build/get-shit-done",
+    "total": 1,
+    "checked": 1,
+    "alive": 1,
+    "dead": 0,
+    "restless": 0,
+    "blocked": 0,
+    "error": 0,
+    "risen": 0,
+    "secs": 1,
+    "rows": [
+      {
+        "url": "https://github.com/open-gsd/gsd-core",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      }
+    ]
+  },
+  {
+    "repo": "localstack/localstack",
+    "total": 36,
+    "checked": 36,
+    "alive": 34,
+    "dead": 0,
+    "restless": 2,
+    "blocked": 0,
+    "error": 0,
+    "risen": 0,
+    "secs": 5,
+    "rows": [
+      {
+        "url": "https://www.localstack.cloud/pricing",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://github.com/orgs/localstack/discussions/categories/bugs",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://localstack.cloud",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://github.com/orgs/localstack/discussions/categories/feature-requests",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://localstack.cloud/pricing",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://docs.docker.com/get-docker/",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://docs.localstack.cloud/user-guide/aws/feature-coverage/",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://docs.localstack.cloud/user-guide/",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://docs.localstack.cloud/user-guide/integrations/aws-cli/#localstack-aws-cli-awslocal",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://docs.localstack.cloud/references/coverage/",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://github.com/localstack/homebrew-tap",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://docs.localstack.cloud/getting-started/installation/#localstack-cli",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://docs.localstack.cloud/getting-started/installation/#docker",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://github.com/localstack/localstack-cli/releases/latest",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://docs.localstack.cloud/getting-started/installation/#docker-compose",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://docs.localstack.cloud/getting-started/installation/#helm",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://docs.localstack.cloud",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://docs.localstack.cloud/references/configuration/",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://docs.localstack.cloud/user-guide/ci/",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://docs.localstack.cloud/user-guide/integrations/",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://docs.localstack.cloud/user-guide/tools/",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://slack.localstack.cloud",
+        "status": "restless",
+        "code": 403,
+        "snapshot": null
+      },
+      {
+        "url": "https://docs.localstack.cloud/references/",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://docs.localstack.cloud/getting-started/faq/",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://app.localstack.cloud",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://docs.localstack.cloud/user-guide/tools/localstack-desktop/",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://docs.localstack.cloud/references/changelog/",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://docs.localstack.cloud/user-guide/tools/localstack-docker-extension/",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://github.com/localstack/localstack/issues/new/choose",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://docs.localstack.cloud/getting-started/help-and-support/",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://github.com/localstack/localstack/issues",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://github.com/localstack/localstack/issues?q=is%3Aissue+is%3Aopen+sort%3Areactions-%2B1-desc+",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://github.com/localstack/localstack/releases",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://opencollective.com/localstack#sponsor",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://opencollective.com/localstack#backer",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://localstack.cloud/slack/",
+        "status": "restless",
+        "code": 403,
+        "snapshot": "https://web.archive.org/web/20231003040834/https://localstack.cloud/slack/"
+      }
+    ]
+  },
+  {
+    "repo": "maybe-finance/maybe",
+    "total": 7,
+    "checked": 7,
+    "alive": 6,
+    "dead": 0,
+    "restless": 0,
+    "blocked": 1,
+    "error": 0,
+    "risen": 0,
+    "secs": 2,
+    "rows": [
+      {
+        "url": "http://localhost:3000",
+        "status": "blocked",
+        "error": "Requests to localhost are not allowed"
+      },
+      {
+        "url": "https://github.com/maybe-finance/maybe/wiki/Mac-Dev-Setup-Guide",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://github.com/maybe-finance/maybe/blob/main/LICENSE",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://github.com/maybe-finance/maybe/wiki/Linux-Dev-Setup-Guide",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://github.com/maybe-finance/maybe/wiki/Windows-Dev-Setup-Guide",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://code.visualstudio.com/docs/devcontainers/containers",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://github.com/maybe-finance/maybe/releases/tag/v0.6.0",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      }
+    ]
+  },
+  {
+    "repo": "microsoft/autogen",
+    "total": 65,
+    "checked": 65,
+    "alive": 65,
+    "dead": 0,
+    "restless": 0,
+    "blocked": 0,
+    "error": 0,
+    "risen": 0,
+    "secs": 10,
+    "rows": [
+      {
+        "url": "https://img.shields.io/badge/LinkedIn-Company?style=flat&logo=linkedin&logoColor=white",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://img.shields.io/badge/discord-chat-green?logo=discord",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://twitter.com/pyautogen",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://img.shields.io/twitter/url/https/twitter.com/cloudposse.svg?style=social&label=Follow%20%40pyautogen",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://www.linkedin.com/company/105812540",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://img.shields.io/badge/Documentation-AutoGen-blue?logo=read-the-docs",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://microsoft.github.io/autogen/",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://img.shields.io/badge/Blog-AutoGen-blue?logo=blogger",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://devblogs.microsoft.com/autogen/",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://aka.ms/autogen-discord",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://img.shields.io/badge/status-archived-red",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://microsoft.github.io/autogen/stable/user-guide/agentchat-user-guide/migration-guide.html",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://learn.microsoft.com/en-us/agent-framework/migration-guide/from-autogen/",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://microsoft.github.io/autogen/stable/user-guide/agentchat-user-guide/tutorial/models.html",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://github.com/microsoft/agent-framework",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://microsoft.github.io/autogen/stable/user-guide/agentchat-user-guide/index.html",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://microsoft.github.io/autogen/dev/user-guide/autogenstudio-user-guide/index.html#a-note-on-security",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://img.shields.io/badge/AutoGen-Python-blue?logo=python&logoColor=white",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://img.shields.io/badge/AutoGen-.NET-green?logo=.net&logoColor=white",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://img.shields.io/badge/AutoGen-Studio-purple?logo=visual-studio&logoColor=white",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://img.shields.io/badge/Install-blue",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://microsoft.github.io/autogen/stable/user-guide/agentchat-user-guide/installation.html",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://img.shields.io/badge/Install-green",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://microsoft.github.io/autogen/dotnet/dev/core/installation.html",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://img.shields.io/badge/Install-purple",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://microsoft.github.io/autogen/stable/user-guide/autogenstudio-user-guide/installation.html",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://img.shields.io/badge/Quickstart-blue",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://microsoft.github.io/autogen/stable/user-guide/agentchat-user-guide/quickstart.html#",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://img.shields.io/badge/Quickstart-green",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://github.com/microsoft/autogen/releases",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://microsoft.github.io/autogen/dotnet/dev/core/index.html",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://img.shields.io/badge/Quickstart-purple",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://microsoft.github.io/autogen/stable/user-guide/autogenstudio-user-guide/usage.html#",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://img.shields.io/badge/Tutorial-blue",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://microsoft.github.io/autogen/stable/user-guide/agentchat-user-guide/tutorial/index.html",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://img.shields.io/badge/Tutorial-green",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://microsoft.github.io/autogen/dotnet/dev/core/tutorial.html",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://img.shields.io/badge/Tutorial-purple",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://github.com/microsoft/autogen/discussions",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://img.shields.io/badge/Docs-blue",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://microsoft.github.io/autogen/stable/reference/index.html#",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://img.shields.io/badge/Docs-green",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://microsoft.github.io/autogen/dotnet/dev/api/Microsoft.AutoGen.Contracts.html",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://img.shields.io/badge/Docs-purple",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://microsoft.github.io/autogen/stable/user-guide/autogenstudio-user-guide/usage.html",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://img.shields.io/badge/PyPi-autogen--core-blue?logo=pypi",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://img.shields.io/badge/PyPi-autogen--agentchat-blue?logo=pypi",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://pypi.org/project/autogen-core/",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://pypi.org/project/autogen-agentchat/",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://img.shields.io/badge/PyPi-autogen--ext-blue?logo=pypi",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://pypi.org/project/autogen-ext/",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://img.shields.io/badge/NuGet-Contracts-green?logo=nuget",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://img.shields.io/badge/NuGet-Core-green?logo=nuget",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://img.shields.io/badge/NuGet-Core.Grpc-green?logo=nuget",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://img.shields.io/badge/NuGet-RuntimeGateway.Grpc-green?logo=nuget",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://img.shields.io/badge/PyPi-autogenstudio-purple?logo=pypi",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://pypi.org/project/autogenstudio/",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://creativecommons.org/licenses/by/4.0/legalcode",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://www.nuget.org/packages/Microsoft.AutoGen.Core/",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://opensource.org/licenses/MIT",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "http://go.microsoft.com/fwlink/?LinkID=254653",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://go.microsoft.com/fwlink/?LinkId=521839",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://www.nuget.org/packages/Microsoft.AutoGen.RuntimeGateway.Grpc/",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://www.nuget.org/packages/Microsoft.AutoGen.Contracts/",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://www.nuget.org/packages/Microsoft.AutoGen.Core.Grpc/",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      }
+    ]
+  },
+  {
+    "repo": "minio/minio",
+    "total": 31,
+    "checked": 31,
+    "alive": 26,
+    "dead": 2,
+    "restless": 2,
+    "blocked": 1,
+    "error": 0,
+    "risen": 2,
+    "secs": 6,
+    "rows": [
+      {
+        "url": "https://img.shields.io/docker/pulls/minio/minio.svg?maxAge=604800",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://min.io/pricing",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://min.io/download",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://img.shields.io/badge/license-AGPL%20V3-blue",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://raw.githubusercontent.com/minio/minio/master/.github/logo.svg?sanitize=true",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://github.com/minio/minio/blob/master/LICENSE",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://hub.docker.com/r/minio/minio/",
+        "status": "dead",
+        "code": 404,
+        "snapshot": "https://web.archive.org/web/20260907043539/https://hub.docker.com/r/minio/minio/"
+      },
+      {
+        "url": "https://www.min.io/product/aistor",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://min.io",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://slack.min.io",
+        "status": "restless",
+        "code": 403,
+        "snapshot": null
+      },
+      {
+        "url": "https://slack.min.io/slack?type=svg",
+        "status": "restless",
+        "code": 403,
+        "snapshot": "https://web.archive.org/web/20260722211534/https://slack.min.io/slack?type=svg"
+      },
+      {
+        "url": "https://github.com/minio/docs",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "http://127.0.0.1:9000",
+        "status": "blocked",
+        "error": "Requests to private or reserved addresses are not allowed"
+      },
+      {
+        "url": "https://golang.org/doc/install",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://golang.org/dl/#stable",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://github.com/minio/minio/releases",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://docs.min.io/enterprise/aistor-object-store/developers/sdk/",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://docs.min.io/community/minio-object-store/operations/deployments/baremetal-deploy-minio-as-a-container.html#deploy-minio-container",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://dl.min.io/server/minio/release/",
+        "status": "dead",
+        "code": 410,
+        "snapshot": "https://web.archive.org/web/20251121163324/https://dl.min.io/server/minio/release/"
+      },
+      {
+        "url": "https://github.com/minio/operator",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://docs.min.io/community/minio-object-store/operations/deployments/kubernetes.html",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://github.com/minio/minio/tree/master/helm/minio",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://docs.min.io/community/minio-object-store/reference/minio-mc.html#quickstart",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://docs.min.io/community/minio-object-store/index.html",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://docs.min.io/community/minio-object-store/operations/concepts/erasure-coding.html",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://docs.min.io/enterprise/aistor-object-store/developers/sdk/go/",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://creativecommons.org/licenses/by/4.0/",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://docs.min.io/community/minio-object-store/reference/minio-mc.html",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://github.com/minio/minio/tree/master/docs",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://github.com/minio/minio/blob/master/COMPLIANCE.md",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://github.com/minio/minio/blob/master/CONTRIBUTING.md",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      }
+    ]
+  },
+  {
+    "repo": "p-e-w/heretic",
+    "total": 35,
+    "checked": 35,
+    "alive": 33,
+    "dead": 1,
+    "restless": 1,
+    "blocked": 0,
+    "error": 0,
+    "risen": 1,
+    "secs": 17,
+    "rows": [
+      {
+        "url": "https://img.shields.io/badge/Matrix-black?logo=matrix&style=for-the-badge",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://img.shields.io/discord/1447831134212984903?color=5865F2&label=discord&labelColor=black&logo=discord&logoColor=white&style=for-the-badge",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://matrix.to/#/#heretic:matrix.org",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://discord.gg/gdXc48gSyT",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://huggingface.co/datasets/huggingface/badges/resolve/main/follow-us-on-hf-md-dark.svg",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://img.shields.io/badge/Codeberg%20mirror-black?logo=codeberg&style=for-the-badge",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://huggingface.co/heretic-org",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://github.com/user-attachments/assets/c9b5a660-7ef9-43c7-991c-fd9d63ea8bd8",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://trendshift.io/api/badge/repositories/20538",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://heretic.sdad.pro/",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://github.com/p-e-w/heretic/issues/601",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://huggingface.co/models?other=heretic",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://codeberg.org/p-e-w/heretic",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://huggingface.co/DreamFast/Qwen-2.5-7b-abliterlitics",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://huggingface.co/DreamFast/Gemma4-e4b-abliterlitics",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://optuna.org/",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://huggingface.co/Qwen/Qwen3-4B-Instruct-2507",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://arxiv.org/abs/2406.11717",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://huggingface.co/blog/grimjim/projected-abliteration",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://huggingface.co/blog/grimjim/norm-preserving-biprojected-abliteration",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://huggingface.co/spaces/heretic-org/Heretic-Grimoire",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://huggingface.co/heretic-org/LFM2.5-VL-3B-heretic/tree/main/reproduce",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://github.com/p-e-w",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://huggingface.co/posts/mlabonne/714992455492422",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://github.com/FailSpy/abliterator",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://github.com/p-e-w/heretic/pull/53",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://github.com/p-e-w/heretic/pull/211",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://github.com/wassname/abliterator",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://trendshift.io/repositories/20538",
+        "status": "restless",
+        "code": 403,
+        "snapshot": "https://web.archive.org/web/20261003123510/https://trendshift.io/repositories/20538"
+      },
+      {
+        "url": "https://github.com/Tsadoq/ErisForge",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://github.com/Sumandora/remove-refusals-with-transformers",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://huggingface.co/blog/mlabonne/abliteration",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://github.com/AUGMXNT/deccp",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://github.com/p-e-w/heretic/pull/191",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://www.gnu.org/licenses/",
+        "status": "dead",
+        "error": "Timed out",
+        "snapshot": "https://web.archive.org/web/20261203211656/https://www.gnu.org/licenses/"
+      }
+    ]
+  },
+  {
+    "repo": "pocketbase/pocketbase",
+    "total": 16,
+    "checked": 16,
+    "alive": 16,
+    "dead": 0,
+    "restless": 0,
+    "blocked": 0,
+    "error": 0,
+    "risen": 0,
+    "secs": 3,
+    "rows": [
+      {
+        "url": "https://ganigeorgiev.com/pocketbase/pocketbase",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://pocketbase.io",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://pocketbase.io/docs",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://github.com/pocketbase/dart-sdk",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://github.com/pocketbase/js-sdk",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://go.dev/doc/install",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://pocketbase.io/docs/how-to-use/",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://pocketbase.io/docs/js-overview/",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://github.com/pocketbase/pocketbase/blob/master/examples/base/main.go",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://pocketbase.io/docs/go-overview/",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://go.dev/doc/install/source#environment",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://github.com/pocketbase/pocketbase/releases",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://github.com/pocketbase/pocketbase/security/policy",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "http://pocketbase.io/docs/testing",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://github.com/orgs/pocketbase/projects/2",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://github.com/pocketbase/pocketbase/issues",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      }
+    ]
+  },
+  {
+    "repo": "sdmg15/Best-websites-a-programmer-should-visit",
+    "total": 706,
+    "checked": 150,
+    "alive": 124,
+    "dead": 7,
+    "restless": 19,
+    "blocked": 0,
+    "error": 0,
+    "risen": 7,
+    "secs": 21,
+    "rows": [
+      {
+        "url": "https://www.devrant.io",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://travis-ci.org/sdmg15/Best-websites-a-programmer-should-visit",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://www.codementor.io",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://www.google.com",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://api.travis-ci.org/sdmg15/Best-websites-a-programmer-should-visit.svg?branch=master",
+        "status": "dead",
+        "code": 404,
+        "snapshot": "https://web.archive.org/web/20221203042203/https://api.travis-ci.org/sdmg15/Best-websites-a-programmer-should-visit.svg?branch=master"
+      },
+      {
+        "url": "https://github.com/tuteng/Best-websites-a-programmer-should-visit-zh",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://stackexchange.com/",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://www.quora.com",
+        "status": "restless",
+        "code": 403,
+        "snapshot": null
+      },
+      {
+        "url": "https://learn-anything.xyz",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://coderanch.com/",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://arstechnica.com",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "http://technews.acm.org",
+        "status": "restless",
+        "code": 403,
+        "snapshot": "https://web.archive.org/web/20261010021846/http://technews.acm.org"
+      },
+      {
+        "url": "https://stackoverflow.com",
+        "status": "restless",
+        "code": 403,
+        "snapshot": "https://web.archive.org/web/20250205120008/https://stackoverflow.com"
+      },
+      {
+        "url": "https://www.cnet.com/news/",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://betterdev.link",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://medium.com/better-programming",
+        "status": "restless",
+        "code": 403,
+        "snapshot": "https://web.archive.org/web/20220625090027/https://medium.com/better-programming"
+      },
+      {
+        "url": "https://frontendfoc.us",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://alternativeto.net",
+        "status": "restless",
+        "code": 403,
+        "snapshot": "https://web.archive.org/web/20261203090417/https://alternativeto.net"
+      },
+      {
+        "url": "https://hndigest.com",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://daily.dev/",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "http://devopslinks.com",
+        "status": "restless",
+        "code": 403,
+        "snapshot": "https://web.archive.org/web/20190426004939/http://devopslinks.com"
+      },
+      {
+        "url": "http://www.gsmarena.com",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://news.ycombinator.com",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "http://highscalability.com",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "http://www.hackernewsletter.com",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://lobste.rs",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://www.producthunt.com",
+        "status": "restless",
+        "code": 403,
+        "snapshot": "https://web.archive.org/web/20261203201125/https://www.producthunt.com"
+      },
+      {
+        "url": "https://slashdot.org",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://hackernoon.com",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://stratechery.com",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://techcrunch.com",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://www.recode.net",
+        "status": "dead",
+        "error": "TLS certificate error",
+        "snapshot": "https://web.archive.org/web/20240727044021/https://www.recode.net"
+      },
+      {
+        "url": "https://dev.to",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://www.theverge.com",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://wccftech.com",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://www.xda-developers.com",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://www.reddit.com/r/programming/",
+        "status": "restless",
+        "code": 403,
+        "snapshot": "https://web.archive.org/web/20261204101221/https://www.reddit.com/r/programming/"
+      },
+      {
+        "url": "https://hashnode.com/",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://rekt.news/",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://hackaday.com",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "http://nautil.us",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://lwn.net",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://stackshare.io",
+        "status": "restless",
+        "code": 429,
+        "snapshot": "https://web.archive.org/web/20260501071336/https://stackshare.io"
+      },
+      {
+        "url": "https://www.codedex.io",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://www.technologyreview.com/magazine/",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://www.freecodecamp.com",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://glitch.com/",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://blackbird.school",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "http://programmingbydoing.com",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "http://www.codeabbey.com",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://www.reddit.com/r/dailyprogrammer/",
+        "status": "restless",
+        "code": 403,
+        "snapshot": "https://web.archive.org/web/20261115085241/https://www.reddit.com/r/dailyprogrammer/"
+      },
+      {
+        "url": "https://www.interviewbit.com",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "http://exercism.io",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://caveofprogramming.com",
+        "status": "dead",
+        "error": "Domain does not resolve",
+        "snapshot": "https://web.archive.org/web/20261004095330/https://caveofprogramming.com"
+      },
+      {
+        "url": "https://github.com/karan/Projects-Solutions",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "http://lod-cloud.net",
+        "status": "dead",
+        "error": "Connection refused",
+        "snapshot": "https://web.archive.org/web/20261203015241/http://lod-cloud.net"
+      },
+      {
+        "url": "http://learnvimscriptthehardway.stevelosh.com",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://vim-adventures.com/",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://www.pramp.com",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "http://rosettacode.org/wiki/Category:Programming_Tasks",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://codegym.cc/",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://www.codecademy.com",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://practice.geeksforgeeks.org",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://edabit.com/challenges",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "http://paqmind.com",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://learngitbranching.js.org",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://teamtreehouse.com",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://ohshitgit.com/",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://www.theodinproject.com/home",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://www.scaler.com/topics/",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://www.sitepen.com/blog/2017/09/21/blockchain-basics/",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://sqlzoo.net/wiki/SQL_Tutorial",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://blockchaindemo.io/",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://hackernoon.com/learn-blockchains-by-building-one-117428612f46",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://coindemo.io/",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://gitcoin.co",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://sqltest.online",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://www.udemy.com/",
+        "status": "restless",
+        "code": 403,
+        "snapshot": "https://web.archive.org/web/20261203180910/https://www.udemy.com/"
+      },
+      {
+        "url": "https://learnmeabitcoin.com/",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://litepaper.com/",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://chaincode.gitbook.io/seminars/",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://learnweb3.io/",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://www.oreilly.com/library/view/mastering-bitcoin/9781491902639/",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://lopp.net/bitcoin.html",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://medium.freecodecamp.org/every-time-you-build-a-to-do-list-app-a-puppy-dies-505b54637a5d?gi=c786640fbd11",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "http://rodiongork.tumblr.com/post/108155476418/wrong-big-projects-for-beginners",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://github.com/karan/Projects",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://github.com/vicky002/1000_Projects",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://mempool.space",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://www.reddit.com/r/AppIdeas/",
+        "status": "restless",
+        "code": 403,
+        "snapshot": "https://web.archive.org/web/20261202000653/https://www.reddit.com/r/AppIdeas/"
+      },
+      {
+        "url": "https://www.geeksforgeeks.org/how-to-begin-with-competitive-programming/",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://www.reddit.com/r/SomebodyMakeThis/",
+        "status": "restless",
+        "code": 403,
+        "snapshot": "https://web.archive.org/web/20260127112005/https://www.reddit.com/r/SomebodyMakeThis/"
+      },
+      {
+        "url": "https://github.com/florinpop17/app-ideas",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://www.kevinlondon.com/2015/05/05/code-review-best-practices.html",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://sourcemaking.com/design_patterns",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://okepi.wordpress.com/2014/08/21/how-to-become-a-programmer-or-the-art-of-googling-well/",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "http://gameprogrammingpatterns.com/",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://medium.freecodecamp.org/how-to-escape-tutorial-purgatory-as-a-new-developer-or-at-any-time-in-your-career-e3a4b2384a40",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://cwe.mitre.org/top25/archive/2022/2022_cwe_top25.html",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://learntocodewith.me",
+        "status": "restless",
+        "code": 403,
+        "snapshot": "https://web.archive.org/web/20260507031325/https://learntocodewith.me"
+      },
+      {
+        "url": "https://martinfowler.com/architecture/",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://github.com/wearehive/project-guidelines",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Software_design_pattern",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://teachyourselfcs.com/",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://medium.freecodecamp.com/things-i-wish-someone-had-told-me-when-i-was-learning-how-to-code-565fc9dcb329?gi=fc6d0a309be",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "http://matt.might.net/articles/what-cs-majors-should-know/",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://henrikwarne.com/2012/12/12/working-as-a-software-developer/",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "http://thecodist.com/article/lessons_from_a_lifetime_of_being_a_programmer",
+        "status": "dead",
+        "code": 404,
+        "snapshot": "https://web.archive.org/web/20230402021949/http://thecodist.com/article/lessons_from_a_lifetime_of_being_a_programmer"
+      },
+      {
+        "url": "https://www.owasp.org",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://stephenhaunts.files.wordpress.com/2014/04/10-ways-to-be-a-better-developer.png",
+        "status": "restless",
+        "code": 403,
+        "snapshot": "https://web.archive.org/web/20240328022635/https://stephenhaunts.files.wordpress.com/2014/04/10-ways-to-be-a-better-developer.png"
+      },
+      {
+        "url": "https://github.com/airbnb/ruby",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://github.com/airbnb/javascript",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://github.com/bbatsov/ruby-style-guide",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "http://www.umich.edu/~eecs381/generalFAQ/Debugging.html",
+        "status": "restless",
+        "code": 403,
+        "snapshot": "https://web.archive.org/web/20210511141333/http://www.umich.edu/~eecs381/generalFAQ/Debugging.html"
+      },
+      {
+        "url": "http://stanford.edu/class/archive/cs/cs106b/cs106b.1158/styleguide.shtml",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://github.com/johnpapa/angular-styleguide/tree/master/a1",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://github.com/prakhar1989/awesome-courses",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://github.com/ossu/computer-science",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://google.github.io/styleguide/cppguide.html",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://www.reddit.com/r/C_Programming/comments/1vuubw/good_c_programming_habits/",
+        "status": "restless",
+        "code": 403,
+        "snapshot": "https://web.archive.org/web/20250329191929/https://www.reddit.com/r/C_Programming/comments/1vuubw/good_c_programming_habits/"
+      },
+      {
+        "url": "https://www.python.org/dev/peps/pep-0008/",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://www.chiark.greenend.org.uk/~sgtatham/bugs.html",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://standardjs.com",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://google.github.io/styleguide/pyguide.html",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://www.reddit.com/r/learnprogramming/comments/1i4ds4/what_are_some_bad_coding_habits_you_would/",
+        "status": "restless",
+        "code": 403,
+        "snapshot": "https://web.archive.org/web/20250331051359/https://www.reddit.com/r/learnprogramming/comments/1i4ds4/what_are_some_bad_coding_habits_you_would/"
+      },
+      {
+        "url": "https://docs.python-guide.org/writing/style/",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://sourcemaking.com/",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://google.github.io/styleguide/javaguide.html",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://refactoring.guru/",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://github.com/behzad888/Aurelia-styleguide",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://coderpad.io",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://github.com/uber-go/guide",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://codepen.io",
+        "status": "restless",
+        "code": 403,
+        "snapshot": "https://web.archive.org/web/20261203121955/https://codepen.io"
+      },
+      {
+        "url": "https://cors-error.dev/cors-tester/",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://crontab.guru/",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://github.com/rust-dev-tools/fmt-rfcs",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "http://vorillaz.github.io/devicons/#/main",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://app.diagrams.net/",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://free-for.dev/#/",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://google.github.io/styleguide/csharp-style.html",
+        "status": "dead",
+        "code": 404,
+        "snapshot": "https://web.archive.org/web/20260601093026/https://google.github.io/styleguide/csharp-style.html"
+      },
+      {
+        "url": "https://imgur.com/",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://regex101.com",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://regexr.com",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://www.kodytools.com/dev-tools",
+        "status": "dead",
+        "code": 404,
+        "snapshot": "https://web.archive.org/web/20260402224323/https://www.kodytools.com/dev-tools"
+      },
+      {
+        "url": "https://hotkeycheatsheet.com",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://www.ray.so/",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://pythonium.net/regex",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://prodia.com/",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://www.saasdesign.io/free-figma-templates",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      },
+      {
+        "url": "https://wit.ai",
+        "status": "alive",
+        "code": 200,
+        "snapshot": null
+      }
+    ]
+  }
+]

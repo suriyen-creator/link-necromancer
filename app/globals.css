@@ -30,6 +30,116 @@ html {
   color-scheme: dark;
 }
 
+/* ---------- Day: the polite corporate face ---------- */
+
+html[data-theme="day"] {
+  color-scheme: light;
+  --night: #f5f6f8;
+  --crypt: #ffffff;
+  --stone: #d9dde3;
+  --bone: #111827;
+  --mist: #5b6472;
+  --ecto: #2563eb;
+  --pulse: #15803d;
+  --blood: #c81e1e;
+  --candle: #a15c07;
+  --font-creepster: ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+}
+
+html[data-theme="day"] body {
+  font-family: ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+}
+
+html[data-theme="day"] .night-only,
+html[data-theme="night"] .day-only {
+  display: none !important;
+}
+
+html[data-theme="day"] .sky,
+html[data-theme="day"] .dirt,
+html[data-theme="day"] .zombie-hand {
+  display: none;
+}
+
+html[data-theme="day"] .tombstone {
+  border-radius: 12px;
+  background: var(--crypt);
+  box-shadow: 0 1px 2px rgb(16 24 40 / 0.06), 0 1px 3px rgb(16 24 40 / 0.08);
+}
+
+html[data-theme="day"] .ecto-glow {
+  box-shadow: none;
+}
+
+html[data-theme="day"] .display-heading {
+  font-weight: 700;
+  letter-spacing: -0.03em;
+}
+
+/* Something is wrong with this page. Every so often, the headline slips. */
+.glitch {
+  position: relative;
+}
+
+html[data-theme="day"] .glitch::after {
+  content: attr(data-glitch);
+  position: absolute;
+  inset: 0;
+  color: #7a0f17;
+  background: var(--night);
+  font-family: var(--font-jetbrains), monospace;
+  opacity: 0;
+  pointer-events: none;
+  animation: slip 11s steps(1, end) infinite 4s;
+}
+
+@keyframes slip {
+  0%, 96.4%, 97.6%, 100% { opacity: 0; transform: none; }
+  96.5% { opacity: 1; transform: translateX(-3px) skewX(-8deg); }
+  97% { opacity: 1; transform: translateX(2px); }
+}
+
+.switch-beckon {
+  animation: beckon 3.2s ease-in-out infinite;
+}
+
+@keyframes beckon {
+  0%, 100% { box-shadow: 0 4px 14px rgb(16 24 40 / 0.12); }
+  50% { box-shadow: 0 0 0 6px rgb(37 99 235 / 0.15), 0 4px 14px rgb(16 24 40 / 0.12); }
+}
+
+/* Lightning when the lights go out; a quick grey dawn when they come back. */
+.flash {
+  position: fixed;
+  inset: 0;
+  z-index: 60;
+  pointer-events: none;
+}
+
+.flash-lightning {
+  animation: lightning 900ms linear both;
+}
+
+@keyframes lightning {
+  0% { background: #fff; opacity: 0; }
+  8% { background: #fff; opacity: 1; }
+  16% { background: #fff; opacity: 0.15; }
+  24% { background: #fff; opacity: 0.95; }
+  30% { background: #000; opacity: 1; }
+  70% { background: #000; opacity: 0.9; }
+  100% { background: #000; opacity: 0; }
+}
+
+.flash-dawn {
+  animation: dawn 700ms ease-out both;
+}
+
+@keyframes dawn {
+  0% { background: #fff; opacity: 0; }
+  30% { background: #fff; opacity: 1; }
+  100% { background: #fff; opacity: 0; }
+}
+
 body {
   background: var(--night);
   color: var(--bone);
@@ -69,6 +179,7 @@ body {
   background: radial-gradient(circle at 35% 35%, #fffbe8 0%, #e9e3c9 55%, #c9c2a4 100%);
   box-shadow: 0 0 60px 10px rgb(255 250 220 / 0.12), 0 0 160px 40px rgb(255 250 220 / 0.06);
   opacity: 0.9;
+  z-index: 1;
 }
 
 .moon::after {
@@ -105,6 +216,37 @@ body {
   opacity: 0.3;
   animation-duration: 80s;
   animation-direction: alternate-reverse;
+}
+
+/* Names of the dead, faint enough that only the flashlight reveals them. */
+.epitaphs span {
+  position: absolute;
+  white-space: nowrap;
+  font-family: var(--font-creepster), cursive;
+  font-size: clamp(16px, 2.2vw, 30px);
+  color: rgb(214 220 232 / 0.17);
+  transform: rotate(-4deg);
+}
+
+.epitaphs span:nth-child(even) {
+  transform: rotate(3deg);
+}
+
+.darkness {
+  position: absolute;
+  inset: 0;
+  background: radial-gradient(
+    circle 240px at var(--fx, 50%) var(--fy, 35%),
+    transparent 0%,
+    rgb(3 4 8 / 0.45) 55%,
+    rgb(3 4 8 / 0.9) 100%
+  );
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .darkness {
+    background: rgb(3 4 8 / 0.6);
+  }
 }
 
 @keyframes fog-drift {

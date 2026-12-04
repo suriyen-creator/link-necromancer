@@ -13,7 +13,9 @@ import {
   STATE_LABELS,
   truncateMiddle,
   type Grave,
+  DAY_LABELS,
 } from "@/lib/verdict";
+import { Say } from "./Say";
 
 interface ResultPanelProps {
   original: string;
@@ -80,17 +82,24 @@ export function ResultPanel({ original, filename, graves, included, onToggle }: 
   return (
     <section aria-labelledby="ritual-title" className="mt-20 rounded-2xl border border-stone bg-crypt/80 p-4 backdrop-blur-sm sm:p-6">
       <h2 id="ritual-title" className="font-display text-4xl text-bone">
-        The Ritual
+        <Say day="Fix links" night="The Ritual" />
       </h2>
       <p className="mt-1 text-sm text-mist">
-        Choose which links to resurrect. Dead links are chosen for you; restless ones might still be alive, so they are up to you.
+        <Say
+          day="Choose which links to replace. Broken links are selected for you; unverified ones might still work, so they are up to you."
+          night="Choose which links to resurrect. Dead links are chosen for you; restless ones might still be alive, so they are up to you."
+        />
       </p>
 
       <div className="mt-6 grid gap-8 lg:grid-cols-[minmax(0,2fr)_minmax(0,3fr)]">
         <div>
-          <h3 className="text-sm uppercase tracking-[0.2em] text-mist">Links to resurrect</h3>
+          <h3 className="text-sm uppercase tracking-[0.2em] text-mist">
+            <Say day="Links to replace" night="Links to resurrect" />
+          </h3>
           {resurrectable.length === 0 ? (
-            <p className="mt-3 text-sm text-mist">Nothing to raise: no dead link has an archived copy.</p>
+            <p className="mt-3 text-sm text-mist">
+              <Say day="Nothing to fix: no broken link has an archived copy." night="Nothing to raise: no dead link has an archived copy." />
+            </p>
           ) : (
             <ul className="mt-3 space-y-2">
               {resurrectable.map((g) => {
@@ -110,7 +119,11 @@ export function ResultPanel({ original, filename, graves, included, onToggle }: 
                         {truncateMiddle(g.url.replace(/^https?:\/\//, ""), 52)}
                       </span>
                       <span className={`text-xs ${g.verdict?.status === "restless" ? "text-candle" : "text-ecto"}`}>
-                        {g.verdict?.status === "restless" ? "Restless" : "Dead"} → archived copy from {snapshotYear(g)}
+                        <Say
+                          day={g.verdict?.status === "restless" ? "Unverified" : "Broken"}
+                          night={g.verdict?.status === "restless" ? "Restless" : "Dead"}
+                        />{" "}
+                        → archived copy from {snapshotYear(g)}
                       </span>
                     </label>
                   </li>
@@ -128,7 +141,9 @@ export function ResultPanel({ original, filename, graves, included, onToggle }: 
                     <input type="checkbox" disabled checked={false} readOnly aria-label={`${g.url} cannot be resurrected`} className="mt-1 h-4 w-4" />
                     <span className="break-all">
                       {truncateMiddle(g.url.replace(/^https?:\/\//, ""), 44)}{" "}
-                      <span className="text-mist/70">({STATE_LABELS[graveState(g)].label})</span>
+                      <span className="text-mist/70">
+                        (<Say day={DAY_LABELS[graveState(g)].label} night={STATE_LABELS[graveState(g)].label} />)
+                      </span>
                     </span>
                   </li>
                 ))}

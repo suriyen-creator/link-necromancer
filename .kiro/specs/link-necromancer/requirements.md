@@ -205,6 +205,34 @@ The MVP scope covers essential link extraction, checking, archival lookup, and m
 6. FOR ALL URLs placed only inside code blocks or inline code, THE Link_Extractor SHALL extract zero URLs
 7. FOR ALL HTTP status codes 100-599 and known error types, the classification function SHALL return exactly one Link_Status
 
+### Requirement 10: Load Markdown from GitHub
+
+_Added after the original spec, on the last day, by Claude Code. It was listed as out of scope; it moved in because judges and users should be able to try their own repository without copying files._
+
+**User Story:** As a maintainer, I want to type my repository's URL instead of pasting the README, so that I can check it in one step.
+
+#### Acceptance Criteria
+
+1. WHEN the user enters `owner/repo` on github.com (with or without scheme, `www.`, `.git`, a trailing slash or a fragment), THE UI SHALL load that repository's README through the GitHub REST API
+2. WHEN the URL is a `tree/<ref>` URL, THE UI SHALL load the README of that ref
+3. WHEN the URL is a `blob` URL or a `raw.githubusercontent.com` URL, THE UI SHALL load that file and use its file name for the download
+4. THE GitHub fetch SHALL run in the browser, not on the server, so it adds no server-side request surface
+5. WHEN the input is not a GitHub URL, the repository has no README, or GitHub rate-limits the request, THE UI SHALL show a plain-language message and leave the textarea unchanged
+
+### Requirement 11: Day and Night Faces
+
+_Added after the original spec, on the last day, by Claude Code, for presentation._
+
+**User Story:** As a visitor, I want the app to start as an ordinary, trustworthy link checker and reveal the graveyard when I turn off the lights, so that the spooky theme is a surprise rather than a barrier.
+
+#### Acceptance Criteria
+
+1. THE UI SHALL render a "day" face (plain labels: OK, Fixed, Broken, Unverified, Error) and a "night" face (Still Breathing, Risen, Lost Soul, Restless Spirit, Unmarked Grave) over the same data and behaviour
+2. A visible toggle SHALL switch faces, expose its state with `aria-pressed`, and remember the choice in localStorage; `?night` in the URL SHALL open the night face
+3. THE chosen face SHALL be applied before first paint (no flash of the other face on reload)
+4. Copy for the face that is not shown SHALL be hidden from assistive technology
+5. WHERE the user prefers reduced motion, THE toggle SHALL switch instantly, without the lightning flash, and the night flashlight SHALL be static
+
 ## Out of Scope
 
 The following features are explicitly excluded from this specification and may be addressed in future work:
@@ -215,7 +243,7 @@ The following features are explicitly excluded from this specification and may b
 - Soft-404 detection (pages returning HTTP 200 with "not found" content)
 - Recursive crawling of websites or sitemaps
 - Archiving live pages to the Wayback Machine via Save Page Now API
-- GitHub repository URL input or GitHub API integration
+- ~~GitHub repository URL input~~ (moved into scope as Requirement 10)
 - Audio alerts or sound effects
 - Command-line interface (CLI) version
 - Browser extension
