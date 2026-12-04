@@ -30,7 +30,7 @@
 
 ## ฉากที่ใช้โชว์ PBT เจอบั๊กในวิดีโอ
 ```bash
-git show 4bf90e9:lib/extract.ts > lib/extract.ts   # extractor ตัวแรกที่ Kiro เขียน
+git show 151aeea:lib/extract.ts > lib/extract.ts   # extractor ตัวแรกที่ Kiro เขียน
 npx vitest run tests/extract.completeness.property.test.ts   # จะขึ้น "Property failed after 1 tests"
 git checkout lib/extract.ts                          # คืนไฟล์เป็นตัวที่แก้แล้ว
 ```
